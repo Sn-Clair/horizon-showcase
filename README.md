@@ -18,13 +18,31 @@ Horizon is a personal project in Windows customisation, systems integration and 
 
 <p><img src="assets/art/why.svg" alt="Three frustrations. One decision." width="100%"></p>
 
-**Microsoft kept pushing AI I never asked for.** Windows keeps gaining AI features that I find useless, and that don't work properly with other AI models. I have nothing against AI, and Horizon was built with it. I simply want to choose which one I use, and when. So I made **Horizon OS**: a polished Windows experience that leaves the choice to me.
+<p><img src="assets/art/why-ai.svg" alt="Frustration one: The AI that wouldn't take no. Sol sits on a pop-up that says: Would you like some AI? Yes or Also yes." width="100%"></p>
 
-**Adobe made PDFs expensive.** I was tired of the pricing, and of what I see as monopolistic behaviour around a format everyone depends on. So I made **[PDF Reader](apps/pdf-reader.md)**: an independent viewer and editor, with no Adobe software, no account and no subscription.
+Windows keeps gaining AI features that I find useless, and they don't work properly with other AI models. I have nothing against AI. Horizon was built with it! I'd just like to be the one who picks it, and when.
 
-**HP's printer apps were full of bugs.** On my own PC, HP's app couldn't even install its own driver. So I made **[Print and Scan](apps/print-and-scan.md)**: built for any brand, it speaks the open standards that modern network printers already share, with no driver and no software from the manufacturer.
+**So I made Horizon OS:** a polished Windows experience where "no" is a complete sentence.
 
-I could have kept complaining. Building something better was more fun.
+<br>
+
+<p><a href="apps/pdf-reader.md"><img src="assets/art/why-pdf.svg" alt="Frustration two: The page that wanted rent. Sol sits on a pop-up that says: Subscribe to keep reading? Monthly or Yearly." width="100%"></a></p>
+
+Everyone depends on PDFs, and Adobe prices them accordingly. I was tired of the cost, and of what I see as monopolistic behaviour. It's a document, not an apartment.
+
+**So I made [PDF Reader](apps/pdf-reader.md):** an independent viewer and editor. No Adobe software, no account, no subscription. You open the file, and it opens.
+
+<br>
+
+<p><a href="apps/print-and-scan.md"><img src="assets/art/why-printer.svg" alt="Frustration three: The printer app that couldn't. Sol sits on a pop-up that says: The driver needs a driver. Retry or Cry." width="100%"></a></p>
+
+HP's printer apps were full of bugs. On my own PC, HP's app couldn't even install its own driver. It had one job.
+
+**So I made [Print and Scan](apps/print-and-scan.md):** built for any brand, it speaks the open standards that modern network printers already share. No driver, no manufacturer's software, no crying.
+
+<br>
+
+I could have kept complaining. Building something better was more fun, and the cat agreed.
 
 <br>
 
