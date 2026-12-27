@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <!-- A disc that sinks into the drive like the sun into the sea -->
+  <linearGradient id="sun" gradientUnits="userSpaceOnUse" x1="128" y1="8" x2="128" y2="248">
+    <stop offset="0" stop-color="#F9C9A6"/>
+    <stop offset="0.45" stop-color="#E58A62"/>
+    <stop offset="1" stop-color="#C6552F"/>
+  </linearGradient>
+  <mask id="cuts" fill="none" stroke="black" stroke-linecap="round" stroke-linejoin="round">
+    <rect width="256" height="256" fill="white" stroke="none"/>
+    <path stroke-width="16" d="M0,183 A313,313 0 0 1 256,183"/>
+    <path stroke-width="20" d="M0,229.4 A313,313 0 0 1 256,229.4"/>
+    <path stroke-width="14" d="M61,102 A68,68 0 0 1 118,45"/>
+  </mask>
+  <path fill="url(#sun)" fill-rule="evenodd" mask="url(#cuts)" d="M40.4,168.2 A104,104 0 1 1 215.6,168.2 A313,313 0 0 0 40.4,168.2 Z M100,112 A28,28 0 1 0 156,112 A28,28 0 1 0 100,112 Z M8,179.6 A313,313 0 0 1 248,179.6 V220 A28,28 0 0 1 220,248 H36 A28,28 0 0 1 8,220 Z"/>
+</svg>
