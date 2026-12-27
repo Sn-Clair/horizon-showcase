@@ -1,15 +1,12 @@
 <p>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../assets/art/app-horizon-apps-dark.svg">
-  <img src="../assets/art/app-horizon-apps-light.svg" alt="Horizon Apps: A small shop that never shouts" width="100%">
-</picture>
+<img src="../assets/art/app-horizon-apps.svg" alt="Horizon Apps: A small shop that never shouts" width="100%">
 </p>
 
 [Horizon OS](../README.md) &nbsp;·&nbsp; [All apps](../README.md#apps) &nbsp;·&nbsp; Version 1.1.4, December 2026
 
 Installs, updates and removes the other Horizon apps. Open it, and it shows what's new. Close it, and it's gone.
 
-<a href="../assets/screens/horizon-apps.png"><img src="../assets/screens/horizon-apps-panel.webp" alt="The Horizon Apps window" width="100%"></a>
+<a href="../assets/screens/horizon-apps.png"><img src="../assets/screens/horizon-apps.webp" alt="The Horizon Apps window" width="100%"></a>
 
 <br>
 
@@ -56,8 +53,5 @@ It doesn't update Windows, drivers or other programs, and it can't remove itself
 Part of Horizon OS, a private, personal project. The app isn't offered for download and isn't digitally signed. Product names belong to their owners.
 
 <p>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../assets/art/goodnight-dark.svg">
-  <img src="../assets/art/goodnight-light.svg" alt="Sol asleep on the horizon as the sun goes down" width="100%">
-</picture>
+<img src="../assets/art/goodnight.svg" alt="Good night. Sol asleep on the horizon" width="100%">
 </p>

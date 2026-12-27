@@ -1,8 +1,5 @@
 <p>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/art/hero-dark.svg">
-  <img src="assets/art/hero-light.svg" alt="Horizon OS: a quieter Windows. Sol the cat sits in front of a rising sun." width="100%">
-</picture>
+<img src="assets/art/hero.svg" alt="Horizon OS: a quieter Windows. Sol the cat sits on the horizon." width="100%">
 </p>
 
 <br>
@@ -35,18 +32,18 @@ I could have kept complaining. Building something better was more fun.
 
 Choose a picture to open that app's own page.
 
-<a href="apps/welcome.md"><img src="assets/screens/welcome-panel.webp" alt="Welcome, choosing a background, with Sol sitting on the left" width="100%"></a>
+<a href="apps/welcome.md"><img src="assets/screens/welcome.webp" alt="Welcome, choosing a background, with Sol sitting on the left" width="100%"></a>
 
 **[Welcome](apps/welcome.md)** is setup without the interrogation: a short guided tour that asks only what matters, one slide at a time. Already running Windows 11? It can add Horizon to the PC you have, and remove it again if you change your mind.
 
 <table>
   <tr>
-    <td width="50%" valign="top"><a href="apps/pc-care.md"><img src="assets/screens/pc-care-panel.webp" alt="PC Care with its privacy switches" width="100%"></a><br><a href="apps/pc-care.md"><b>PC Care</b></a><br>Startup, drivers, system health and privacy in one place. Every switch can be undone.</td>
-    <td width="50%" valign="top"><a href="apps/terminal.md"><img src="assets/screens/terminal-panel.webp" alt="Terminal with the Horizon sun made of dots, and Sol typing on a laptop" width="100%"></a><br><a href="apps/terminal.md"><b>Terminal</b></a><br>PowerShell, dressed for Linux. Sol works the late shift in the corner.</td>
+    <td width="50%" valign="top"><a href="apps/pc-care.md"><img src="assets/screens/pc-care-small.webp" alt="PC Care with its privacy switches" width="100%"></a><br><a href="apps/pc-care.md"><b>PC Care</b></a><br>Startup, drivers, system health and privacy in one place. Every switch can be undone.</td>
+    <td width="50%" valign="top"><a href="apps/terminal.md"><img src="assets/screens/terminal-small.webp" alt="Terminal with the Horizon sun made of dots, and Sol typing on a laptop" width="100%"></a><br><a href="apps/terminal.md"><b>Terminal</b></a><br>PowerShell, dressed for Linux. Sol works the late shift in the corner.</td>
   </tr>
   <tr>
-    <td width="50%" valign="top"><a href="apps/clock.md"><img src="assets/screens/clock-panel.webp" alt="Clock with timers drawn as setting suns" width="100%"></a><br><a href="apps/clock.md"><b>Clock</b></a><br>Each timer is a small sun. When it sets, time's up.</td>
-    <td width="50%" valign="top"><a href="apps/horizon-apps.md"><img src="assets/screens/horizon-apps-panel.webp" alt="Horizon Apps listing the apps with their versions" width="100%"></a><br><a href="apps/horizon-apps.md"><b>Horizon Apps</b></a><br>A small app store of its own, for installing, updating and removing the other apps.</td>
+    <td width="50%" valign="top"><a href="apps/clock.md"><img src="assets/screens/clock-small.webp" alt="Clock with timers drawn as setting suns" width="100%"></a><br><a href="apps/clock.md"><b>Clock</b></a><br>Each timer is a small sun. When it sets, time's up.</td>
+    <td width="50%" valign="top"><a href="apps/horizon-apps.md"><img src="assets/screens/horizon-apps-small.webp" alt="Horizon Apps listing the apps with their versions" width="100%"></a><br><a href="apps/horizon-apps.md"><b>Horizon Apps</b></a><br>A small app store of its own, for installing, updating and removing the other apps.</td>
   </tr>
 </table>
 
@@ -56,28 +53,14 @@ Choose a picture to open that app's own page.
 
 Eleven apps, one design and one shared code library. Each app is a single file, built with tools that already come with Windows. **Choose an app** to see how it differs from the usual ones, what went into it, and what still needs testing.
 
-<table>
-  <tr>
-    <td width="33%" align="center" valign="top"><br><a href="apps/calculator.md"><img src="assets/logos/calculator.svg" width="56" alt=""><br><b>Calculator</b></a><br>Shows the answer as you type<br><br></td>
-    <td width="33%" align="center" valign="top"><br><a href="apps/clock.md"><img src="assets/logos/clock.svg" width="56" alt=""><br><b>Clock</b></a><br>Alarms, timers and a stopwatch<br><br></td>
-    <td width="33%" align="center" valign="top"><br><a href="apps/pdf-reader.md"><img src="assets/logos/pdf-reader.svg" width="56" alt=""><br><b>PDF Reader</b></a><br>Views and edits PDFs, no Adobe needed<br><br></td>
-  </tr>
-  <tr>
-    <td align="center" valign="top"><br><a href="apps/print-and-scan.md"><img src="assets/logos/print-and-scan.svg" width="56" alt=""><br><b>Print and Scan</b></a><br>Built for any brand, no driver needed<br><br></td>
-    <td align="center" valign="top"><br><a href="apps/sunrise.md"><img src="assets/logos/sunrise.svg" width="56" alt=""><br><b>Sunrise</b></a><br>Greets you with a sunrise at sign-in<br><br></td>
-    <td align="center" valign="top"><br><a href="apps/pc-care.md"><img src="assets/logos/pc-care.svg" width="56" alt=""><br><b>PC Care</b></a><br>Settings, drivers and system health<br><br></td>
-  </tr>
-  <tr>
-    <td align="center" valign="top"><br><a href="apps/terminal.md"><img src="assets/logos/terminal.svg" width="56" alt=""><br><b>Terminal</b></a><br>PowerShell with a Linux look<br><br></td>
-    <td align="center" valign="top"><br><a href="apps/iso-mount.md"><img src="assets/logos/iso-mount.svg" width="56" alt=""><br><b>ISO Mount</b></a><br>Opens disc images as drives<br><br></td>
-    <td align="center" valign="top"><br><a href="apps/connector-check.md"><img src="assets/logos/connector-check.svg" width="56" alt=""><br><b>Connector Check</b></a><br>Monitors the power plug of an ASUS ROG Astral graphics card<br><br></td>
-  </tr>
-  <tr>
-    <td align="center" valign="top"><br><a href="apps/welcome.md"><img src="assets/logos/welcome.svg" width="56" alt=""><br><b>Welcome</b></a><br>Guides you through setup<br><br></td>
-    <td align="center" valign="top"><br><a href="apps/horizon-apps.md"><img src="assets/logos/horizon-apps.svg" width="56" alt=""><br><b>Horizon Apps</b></a><br>Installs and updates the others<br><br></td>
-    <td align="center" valign="top"><br><img src="assets/art/sol.svg" width="56" alt=""><br><b>Sol</b><br>Not an app. Head of morale<br><br></td>
-  </tr>
-</table>
+<p>
+<a href="apps/calculator.md"><img src="assets/art/tile-calculator.svg" alt="Calculator: Shows the answer as you type" width="50%"></a><a href="apps/clock.md"><img src="assets/art/tile-clock.svg" alt="Clock: Alarms, timers, stopwatch" width="50%"></a><br>
+<a href="apps/pdf-reader.md"><img src="assets/art/tile-pdf-reader.svg" alt="PDF Reader: PDFs, without Adobe" width="50%"></a><a href="apps/print-and-scan.md"><img src="assets/art/tile-print-and-scan.svg" alt="Print and Scan: Any brand, no driver" width="50%"></a><br>
+<a href="apps/sunrise.md"><img src="assets/art/tile-sunrise.svg" alt="Sunrise: A sunrise at sign-in" width="50%"></a><a href="apps/pc-care.md"><img src="assets/art/tile-pc-care.svg" alt="PC Care: Settings and system health" width="50%"></a><br>
+<a href="apps/terminal.md"><img src="assets/art/tile-terminal.svg" alt="Terminal: PowerShell, Linux look" width="50%"></a><a href="apps/iso-mount.md"><img src="assets/art/tile-iso-mount.svg" alt="ISO Mount: Disc images as drives" width="50%"></a><br>
+<a href="apps/connector-check.md"><img src="assets/art/tile-connector-check.svg" alt="Connector Check: Watches the GPU power plug" width="50%"></a><a href="apps/welcome.md"><img src="assets/art/tile-welcome.svg" alt="Welcome: Guides you through setup" width="50%"></a><br>
+<a href="apps/horizon-apps.md"><img src="assets/art/tile-horizon-apps.svg" alt="Horizon Apps: Installs and updates the rest" width="50%"></a><img src="assets/art/tile-sol.svg" alt="Sol: not an app, head of morale" width="50%">
+</p>
 
 <br>
 
@@ -86,10 +69,7 @@ Eleven apps, one design and one shared code library. Each app is a single file, 
 There are two ways to get Horizon. For a **new PC**, install it from a custom Windows image. For a **PC you already use**, run Welcome, and your files stay where they are. Both draw on the same master list of settings, so the two never drift apart.
 
 <p>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/art/map-dark.svg">
-  <img src="assets/art/map-light.svg" alt="Shared settings feed Welcome and PC Care, which set up the PC you already use. The official Windows 11 image, the shared settings and the eleven apps go into a custom image, which is tested in a virtual machine and then installed on a new PC. Horizon Apps keeps the apps up to date on both." width="100%">
-</picture>
+<img src="assets/art/map.svg" alt="Two ways in. One list of settings. Shared settings feed Welcome and PC Care, which set up the PC you already use. The official Windows 11 image, the shared settings and the eleven apps go into a custom image, which is tested in a virtual machine and then installed on a new PC. Horizon Apps keeps the apps up to date on both." width="100%">
 </p>
 
 <br>
@@ -129,10 +109,7 @@ Microsoft Defender and Windows Update stay on by design. Horizon does change som
 <h2 id="work"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/art/title-work-dark.svg"><img src="assets/art/title-work-light.svg" alt="The work behind it"></picture></h2>
 
 <p>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/art/numbers-dark.svg">
-  <img src="assets/art/numbers-light.svg" alt="118 commits. 54 hours from the first commit to the 118th. 335 of 335 settings correct in the trial of version 14. More than 41 million tokens in the last three sessions alone." width="100%">
-</picture>
+<img src="assets/art/numbers.svg" alt="118 commits. 54 hours from the first commit to the 118th. 335 of 335 settings correct in the trial of version 14. More than 41 million tokens in the last three sessions alone." width="100%">
 </p>
 
 <br>
@@ -141,12 +118,7 @@ The main repository went from its first commit to its 118th in just under 54 hou
 
 Tokens are the small pieces of text that Claude reads and writes. The three most recent sessions were measured directly from their logs on 27 December 2026, the last one while this page was still being made:
 
-| Session | Tokens in total | Written by Claude |
-| --- | ---: | ---: |
-| Choosing which apps Welcome removes | 13,587,169 | 126,048 |
-| Keeping the sound on one device | 15,389,032 | 80,003 |
-| Designing this page | 12,551,785 | 72,012 |
-| **Together** | **41,527,986** | **278,063** |
+<p><img src="assets/art/tokens.svg" alt="41,527,986 tokens in three sessions, of which Claude wrote 278,063. Choosing which apps Welcome removes: 13,587,169 in total, 126,048 written by Claude. Keeping the sound on one device: 15,389,032 in total, 80,003 written by Claude. Designing this page: 12,551,785 in total, 72,012 written by Claude." width="100%"></p>
 
 That came to 187 replies and 530 actions, such as editing a file or running a test. About 97% of the total is Claude re-reading the conversation so far before each step. The earlier sessions, which built most of Horizon, ran elsewhere, mostly on another PC. They aren't counted here, so the real total is higher.
 
@@ -187,8 +159,5 @@ Most screenshots show sample data. The Horizon Apps picture was redrawn from the
 <br>
 
 <p>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/art/goodnight-dark.svg">
-  <img src="assets/art/goodnight-light.svg" alt="Sol asleep on the horizon as the sun goes down" width="100%">
-</picture>
+<img src="assets/art/goodnight.svg" alt="Good night. Sol asleep on the horizon" width="100%">
 </p>

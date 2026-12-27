@@ -1,15 +1,12 @@
 <p>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../assets/art/app-print-and-scan-dark.svg">
-  <img src="../assets/art/app-print-and-scan-light.svg" alt="Print and Scan: One app, built for any brand" width="100%">
-</picture>
+<img src="../assets/art/app-print-and-scan.svg" alt="Print and Scan: One app, built for any brand" width="100%">
 </p>
 
 [Horizon OS](../README.md) &nbsp;·&nbsp; [All apps](../README.md#apps) &nbsp;·&nbsp; Version 1.2.5, December 2026
 
 Prints and scans over your home network, with no driver and no software from the printer's manufacturer. It began when HP's own app couldn't install its own driver.
 
-<a href="../assets/screens/print-and-scan.png"><img src="../assets/screens/print-and-scan-panel.webp" alt="The Print and Scan window" width="100%"></a>
+<a href="../assets/screens/print-and-scan.png"><img src="../assets/screens/print-and-scan.webp" alt="The Print and Scan window" width="100%"></a>
 
 <br>
 
@@ -58,8 +55,5 @@ It doesn't work with printers connected only by USB, or with older ones that nee
 Part of Horizon OS, a private, personal project. The app isn't offered for download and isn't digitally signed. Product names belong to their owners.
 
 <p>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../assets/art/goodnight-dark.svg">
-  <img src="../assets/art/goodnight-light.svg" alt="Sol asleep on the horizon as the sun goes down" width="100%">
-</picture>
+<img src="../assets/art/goodnight.svg" alt="Good night. Sol asleep on the horizon" width="100%">
 </p>

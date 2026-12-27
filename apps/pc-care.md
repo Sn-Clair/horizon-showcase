@@ -1,15 +1,12 @@
 <p>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../assets/art/app-pc-care-dark.svg">
-  <img src="../assets/art/app-pc-care-light.svg" alt="PC Care: Maintenance without the mystery" width="100%">
-</picture>
+<img src="../assets/art/app-pc-care.svg" alt="PC Care: Maintenance without the mystery" width="100%">
 </p>
 
 [Horizon OS](../README.md) &nbsp;·&nbsp; [All apps](../README.md#apps) &nbsp;·&nbsp; Version 2.1.13, December 2026
 
 Startup programs, drivers, system health, privacy settings and unwanted apps, all in one place. It was first two separate apps, which were joined and extended.
 
-<a href="../assets/screens/pc-care.png"><img src="../assets/screens/pc-care-panel.webp" alt="The PC Care window" width="100%"></a>
+<a href="../assets/screens/pc-care.png"><img src="../assets/screens/pc-care.webp" alt="The PC Care window" width="100%"></a>
 
 <br>
 
@@ -58,8 +55,5 @@ It never downloads or installs drivers. Microsoft apps that it removes don't com
 Part of Horizon OS, a private, personal project. The app isn't offered for download and isn't digitally signed. Product names belong to their owners.
 
 <p>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../assets/art/goodnight-dark.svg">
-  <img src="../assets/art/goodnight-light.svg" alt="Sol asleep on the horizon as the sun goes down" width="100%">
-</picture>
+<img src="../assets/art/goodnight.svg" alt="Good night. Sol asleep on the horizon" width="100%">
 </p>
