@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <!-- A page with a folded corner. The water lines are its last lines of text -->
+  <linearGradient id="sun" gradientUnits="userSpaceOnUse" x1="128" y1="8" x2="128" y2="248">
+    <stop offset="0" stop-color="#F9C9A6"/>
+    <stop offset="0.45" stop-color="#E58A62"/>
+    <stop offset="1" stop-color="#C6552F"/>
+  </linearGradient>
+  <mask id="cuts" fill="none" stroke="black" stroke-linecap="round" stroke-linejoin="round">
+    <rect width="256" height="256" fill="white" stroke="none"/>
+    <path stroke-width="16" d="M0,183 A313,313 0 0 1 256,183"/>
+    <path stroke-width="20" d="M0,229.4 A313,313 0 0 1 256,229.4"/>
+    <path stroke-width="16" d="M80,112 H176"/>
+  </mask>
+  <path fill="url(#sun)" fill-rule="evenodd" mask="url(#cuts)" d="M68,8 H146 V58 A16,16 0 0 0 162,74 H212 V224 A24,24 0 0 1 188,248 H68 A24,24 0 0 1 44,224 V32 A24,24 0 0 1 68,8 Z M162,14 L206,58 H170 A8,8 0 0 1 162,50 Z"/>
+</svg>
