@@ -1,14 +1,10 @@
 <p align="center">
-  <img src="assets/horizon.png" alt="Horizon OS — a quiet Windows 11, with its own look and apps" width="100%">
+  <img src="assets/visuals/hero.webp" alt="Horizon OS. A quieter Windows. Personal engineering project." width="100%">
 </p>
 
 <p align="center">
-  <b>Windows customisation · Systems integration · Windows deployment</b>
-</p>
-
-<p align="center">
-  A personal engineering project by Christian Maiello, built with Claude.<br>
-  Windows 11 Pro underneath. A calmer, more cohesive experience on top.
+  <b>Windows customisation, systems integration and deployment engineering.</b><br>
+  A personal project by Christian Maiello, built with Claude.
 </p>
 
 <p align="center">
@@ -18,7 +14,11 @@
   <a href="#my-contribution">My contribution</a>
 </p>
 
-> **Portfolio showcase:** Horizon is a private personal project, not a separate operating system or a publicly distributed Windows ISO. Screenshots show the existing interfaces, including sample data used for demonstration. No installer is offered here.
+<p align="center">
+  <img src="assets/visuals/stack.svg" alt="Technical stack: Windows 11 Pro, PowerShell configuration, C# and WPF desktop apps, GitHub Releases distribution." width="100%">
+</p>
+
+> **Portfolio showcase:** Horizon is a private personal project based on Windows 11, not a separate operating system. Screenshots include sample data used for demonstration. No Windows ISO, executable or installer is offered here.
 
 ## The experience
 
@@ -26,16 +26,16 @@ Horizon began with a practical question: can a standard Windows installation fee
 
 <table>
   <tr>
-    <td width="50%"><img src="assets/welcome.png" alt="Welcome setup interface"><br><b>Welcome</b><br>Guided setup and migration into an existing Windows installation.</td>
-    <td width="50%"><img src="assets/pc-care.png" alt="PC Care privacy settings"><br><b>PC Care</b><br>A single place for system settings, privacy, startup and maintenance.</td>
+    <td width="50%"><a href="assets/welcome.png"><img src="assets/visuals/welcome-panel.webp" alt="Welcome setup interface" width="100%"></a><br><b>Welcome</b><br>Guided setup and migration into an existing Windows installation.</td>
+    <td width="50%"><a href="assets/pc-care.png"><img src="assets/visuals/pc-care-panel.webp" alt="PC Care privacy settings" width="100%"></a><br><b>PC Care</b><br>A single place for system settings, privacy, startup and maintenance.</td>
   </tr>
   <tr>
-    <td width="50%"><img src="assets/horizon-apps.png" alt="Horizon app manager"><br><b>Horizon Apps</b><br>Installs and updates the utility suite from private GitHub releases (sample catalogue shown).</td>
-    <td width="50%"><img src="assets/clock.png" alt="Horizon clock timers"><br><b>Clock</b><br>Shared visual identity applied to everyday tools.</td>
+    <td width="50%"><a href="assets/horizon-apps.png"><img src="assets/visuals/horizon-apps-panel.webp" alt="Horizon app manager" width="100%"></a><br><b>Horizon Apps</b><br>Installs and updates the utility suite from private GitHub releases (sample catalogue shown).</td>
+    <td width="50%"><a href="assets/clock.png"><img src="assets/visuals/clock-panel.webp" alt="Horizon clock timers" width="100%"></a><br><b>Clock</b><br>Shared visual identity applied to everyday tools.</td>
   </tr>
 </table>
 
-## What I built
+## Engineering overview
 
 | Area | Implementation |
 | --- | --- |
@@ -46,6 +46,11 @@ Horizon began with a practical question: can a standard Windows installation fee
 | **Maintainability** | Build scripts, source documentation, decision records, structural checks and application tests. |
 
 ## Architecture
+
+<img src="assets/visuals/architecture.svg" alt="Horizon system map: official Windows media and shared settings feed the PowerShell ISO builder; virtual machine validation precedes custom installation. The same settings guide Welcome and PC Care. Shared C# and WPF code feeds the ISO and the separate private GitHub app releases, which the updater brings to existing or custom Windows installations." width="100%">
+
+<details>
+<summary>Explore the technical flow (interactive diagram)</summary>
 
 ```mermaid
 flowchart TD
@@ -62,6 +67,8 @@ flowchart TD
     I --> J
     I --> K
 ```
+
+</details>
 
 The same configuration is used across installation and runtime tools. Application releases remain separate from the operating system build.
 
