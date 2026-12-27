@@ -1,102 +1,128 @@
-<p align="center">
-  <img src="assets/visuals/hero.webp" alt="Horizon OS. A quieter Windows. Personal engineering project." width="100%">
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/art/hero-dark.svg">
+  <img src="assets/art/hero-light.svg" alt="Horizon OS: a quieter Windows. Sol the cat sits in front of a rising sun." width="100%">
+</picture>
 </p>
 
-<p align="center">
-  <b>Windows customisation, systems integration and deployment engineering.</b><br>
-  A personal project by Christian Maiello, built with Claude.
-</p>
+<br>
 
-<p align="center">
-  <a href="#the-experience">The experience</a> ·
-  <a href="#architecture">Architecture</a> ·
-  <a href="#verification-and-safety">Verification</a> ·
-  <a href="#my-contribution">My contribution</a>
-</p>
+Horizon is Windows 11 Pro without the noise: no ads, no Copilot, no Edge, and no apps you didn't ask for. In their place come a calm look, eleven small apps, and Sol the cat. Underneath it's still Microsoft's Windows, so updates, drivers and games work as usual.
 
-<p align="center">
-  <img src="assets/visuals/stack.svg" alt="Technical stack: Windows 11 Pro, PowerShell configuration, C# and WPF desktop apps, GitHub Releases distribution." width="100%">
-</p>
+It's a personal project in Windows customisation, systems integration and deployment, by **Christian Maiello**, built with Claude.
 
-> **Portfolio showcase:** Horizon is a private personal project based on Windows 11, not a separate operating system. Screenshots include sample data used for demonstration. No Windows ISO, executable or installer is offered here.
+[A look inside](#inside) &nbsp;·&nbsp; [The apps](#apps) &nbsp;·&nbsp; [How it works](#how) &nbsp;·&nbsp; [What's proven](#proof) &nbsp;·&nbsp; [My part](#role)
 
-## The experience
+<br>
 
-Horizon began with a practical question: can a standard Windows installation feel quieter and more intentional without replacing Windows itself? The result is a scripted Windows configuration, a coordinated visual identity and a family of eleven small utilities. Sol, the cat, gives the setup its character.
+<h2 id="inside"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/art/title-inside-dark.svg"><img src="assets/art/title-inside-light.svg" alt="A look inside"></picture></h2>
+
+<a href="assets/screens/welcome.png"><img src="assets/screens/welcome-panel.webp" alt="Welcome, choosing a background, with Sol sitting on the left" width="100%"></a>
+
+**Welcome** asks how you'd like your PC, slide by slide. It also moves Horizon into a Windows you already have, and back out again.
 
 <table>
   <tr>
-    <td width="50%"><a href="assets/welcome.png"><img src="assets/visuals/welcome-panel.webp" alt="Welcome setup interface" width="100%"></a><br><b>Welcome</b><br>Guided setup and migration into an existing Windows installation.</td>
-    <td width="50%"><a href="assets/pc-care.png"><img src="assets/visuals/pc-care-panel.webp" alt="PC Care privacy settings" width="100%"></a><br><b>PC Care</b><br>A single place for system settings, privacy, startup and maintenance.</td>
+    <td width="50%" valign="top"><a href="assets/screens/pc-care.png"><img src="assets/screens/pc-care-panel.webp" alt="PC Care with its privacy switches" width="100%"></a><br><b>PC Care</b><br>Startup, drivers, health and privacy. Every switch can be undone.</td>
+    <td width="50%" valign="top"><a href="assets/screens/terminal.png"><img src="assets/screens/terminal-panel.webp" alt="Terminal with the Horizon sun made of dots, and Sol typing on a laptop" width="100%"></a><br><b>Terminal</b><br>A Linux look, with Sol at work in the corner.</td>
   </tr>
   <tr>
-    <td width="50%"><a href="assets/horizon-apps.png"><img src="assets/visuals/horizon-apps-panel.webp" alt="Horizon app manager" width="100%"></a><br><b>Horizon Apps</b><br>Installs and updates the utility suite from private GitHub releases (sample catalogue shown).</td>
-    <td width="50%"><a href="assets/clock.png"><img src="assets/visuals/clock-panel.webp" alt="Horizon clock timers" width="100%"></a><br><b>Clock</b><br>Shared visual identity applied to everyday tools.</td>
+    <td width="50%" valign="top"><a href="assets/screens/clock.png"><img src="assets/screens/clock-panel.webp" alt="Clock with timers drawn as setting suns" width="100%"></a><br><b>Clock</b><br>Every timer is a setting sun.</td>
+    <td width="50%" valign="top"><a href="assets/screens/horizon-apps.png"><img src="assets/screens/horizon-apps-panel.webp" alt="Horizon Apps listing the apps with their versions" width="100%"></a><br><b>Horizon Apps</b><br>Installs the others and keeps them up to date.</td>
   </tr>
 </table>
 
-## Engineering overview
+<br>
 
-| Area | Implementation |
+<h2 id="apps"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/art/title-apps-dark.svg"><img src="assets/art/title-apps-light.svg" alt="Eleven small apps"></picture></h2>
+
+They share one look and one code library. Each is a single file, built with the compiler that Windows already has.
+
+<table>
+  <tr>
+    <td width="33%" align="center" valign="top"><br><img src="assets/logos/calculator.svg" width="56" alt=""><br><b>Calculator</b><br>Calculates while you type<br><br></td>
+    <td width="33%" align="center" valign="top"><br><img src="assets/logos/clock.svg" width="56" alt=""><br><b>Clock</b><br>Alarms, timers and a stopwatch<br><br></td>
+    <td width="33%" align="center" valign="top"><br><img src="assets/logos/pdf-reader.svg" width="56" alt=""><br><b>PDF Reader</b><br>Reads and edits PDFs in tabs<br><br></td>
+  </tr>
+  <tr>
+    <td align="center" valign="top"><br><img src="assets/logos/print-and-scan.svg" width="56" alt=""><br><b>Print and Scan</b><br>Network printing without a driver<br><br></td>
+    <td align="center" valign="top"><br><img src="assets/logos/sunrise.svg" width="56" alt=""><br><b>Sunrise</b><br>A short sunrise when you sign in<br><br></td>
+    <td align="center" valign="top"><br><img src="assets/logos/pc-care.svg" width="56" alt=""><br><b>PC Care</b><br>Looks after settings and drivers<br><br></td>
+  </tr>
+  <tr>
+    <td align="center" valign="top"><br><img src="assets/logos/terminal.svg" width="56" alt=""><br><b>Terminal</b><br>PowerShell with a Linux look<br><br></td>
+    <td align="center" valign="top"><br><img src="assets/logos/iso-mount.svg" width="56" alt=""><br><b>ISO Mount</b><br>Opens an ISO file as a drive<br><br></td>
+    <td align="center" valign="top"><br><img src="assets/logos/connector-check.svg" width="56" alt=""><br><b>Connector Check</b><br>Watches a graphics card's power plug<br><br></td>
+  </tr>
+  <tr>
+    <td align="center" valign="top"><br><img src="assets/logos/welcome.svg" width="56" alt=""><br><b>Welcome</b><br>Sets up Horizon with you<br><br></td>
+    <td align="center" valign="top"><br><img src="assets/logos/horizon-apps.svg" width="56" alt=""><br><b>Horizon Apps</b><br>Installs and updates the rest<br><br></td>
+    <td align="center" valign="top"><br><img src="assets/art/sol.svg" width="56" alt=""><br><b>Sol</b><br>Not an app. He's the cat<br><br></td>
+  </tr>
+</table>
+
+<br>
+
+<h2 id="how"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/art/title-how-dark.svg"><img src="assets/art/title-how-light.svg" alt="How it fits together"></picture></h2>
+
+There are two ways in: a fresh installation from a custom ISO, or Welcome on a PC you already use. Both read the same list of settings, so they never disagree.
+
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/art/map-dark.svg">
+  <img src="assets/art/map-light.svg" alt="Shared settings feed Welcome and PC Care, which change a PC you already use. The official Windows 11 disc, the shared settings and the eleven apps go into the ISO build, which is tried in a virtual PC and then installs a new PC. Horizon Apps updates the apps on both." width="100%">
+</picture>
+</p>
+
+<br>
+
+| Part | How it's made |
 | --- | --- |
-| **Deployment** | PowerShell pipeline for a custom Windows installation image, starting with official Microsoft media. |
-| **System configuration** | Shared settings consumed by the ISO builder and runtime tools, with documented restoration paths. |
-| **Applications** | Eleven C# utilities, a shared WPF component library, and coordinated visual assets. |
-| **Distribution** | Separate private release repository, app catalogue, versioned binaries and SHA-256 integrity checks. |
-| **Maintainability** | Build scripts, source documentation, decision records, structural checks and application tests. |
+| **Deployment** | A PowerShell pipeline that turns official Microsoft media into a custom installation image |
+| **Settings** | One shared list for the ISO, Welcome and PC Care, with documented ways back |
+| **Apps** | Eleven C# programs on a shared WPF library |
+| **Updates** | A private release repository with a catalogue, versions and SHA-256 integrity checks |
+| **Upkeep** | Build scripts, a handbook, decision records, structural checks and app tests |
 
-## Architecture
+<br>
 
-<img src="assets/visuals/architecture.svg" alt="Horizon system map: official Windows media and shared settings feed the PowerShell ISO builder; virtual machine validation precedes custom installation. The same settings guide Welcome and PC Care. Shared C# and WPF code feeds the ISO and the separate private GitHub app releases, which the updater brings to existing or custom Windows installations." width="100%">
+<h2 id="proof"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/art/title-proof-dark.svg"><img src="assets/art/title-proof-light.svg" alt="What has been proven"></picture></h2>
 
-<details>
-<summary>Explore the technical flow (interactive diagram)</summary>
+- [x] ISO v14 passed its recorded trial in a virtual machine on 25 December 2026
+- [x] Welcome moved Horizon into a real laptop and back out, with an earlier release
+- [x] Downloads are checked for integrity, sign-in tokens are protected by Windows, and releases are versioned
 
-```mermaid
-flowchart TD
-    A["Official Windows 11 media"] --> D["PowerShell ISO build"]
-    B["Shared configuration"] --> D
-    B --> E["Welcome / PC Care"]
-    C["C# + shared WPF components"] --> F["Application builds"]
-    F --> D
-    F --> G["Private GitHub releases"]
-    D --> H["Virtual machine validation"]
-    G --> I["Horizon Apps updater"]
-    E --> J["Existing Windows installation"]
-    H --> K["Custom Windows installation"]
-    I --> J
-    I --> K
-```
+**Still to come**
 
-</details>
+- [ ] The way back, tested again with the current Welcome
+- [ ] Installing from a real USB stick, on more kinds of hardware
+- [ ] A reproducible build with automated checks
+- [ ] Signed releases, and a write-up of the security trade-offs
+- [ ] A short demo of the setup, the app manager and the way back
 
-The same configuration is used across installation and runtime tools. Application releases remain separate from the operating system build.
+Defender and Windows Update stay on by design. Some privacy and security settings of Windows are changed, and this is not a security certification. A checksum shows that a file matches its catalogue, not who published it. The apps are currently unsigned.
 
-## Verification and safety
+<br>
 
-| Status | Evidence |
-| --- | --- |
-| **Documented** | ISO v14 passed its recorded virtual machine trial on 25 December 2026. |
-| **Documented** | Welcome migration and restoration were tested on a laptop with an earlier release. |
-| **Implemented** | App download integrity checks; Windows-protected sign-in token storage; versioned releases. |
-| **Pending** | Repeat restoration test for current Welcome, real USB installation, wider hardware validation. |
-| **Pending** | Automated build gates and cryptographic release signing. |
+<h2 id="role"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/art/title-role-dark.svg"><img src="assets/art/title-role-light.svg" alt="My part in it"></picture></h2>
 
-Defender and Windows Update are retained by design. Some Windows privacy and security settings are changed; the project is not a security certification. A checksum verifies integrity against its catalogue, not the identity of the publisher. The executables are currently unsigned.
+I defined the product direction and the Windows configuration, guided the development with Claude, iterated on the user experience, and reviewed how it's deployed, tested and distributed. Horizon combines my practical background in IT support and integration with AI-assisted software development.
 
-## My contribution
+**Made with** Windows 11 · PowerShell · C# · WPF · Git · GitHub Releases · virtual machines
 
-I defined the product direction and Windows configuration, guided the development with Claude, iterated on the user experience, and reviewed the deployment, testing and distribution approach. Horizon combines my practical IT support and integration background with AI-assisted software development.
+<br>
 
-**Tools:** Windows 11 · PowerShell · C# · WPF · Git · GitHub Releases · Virtual machines
+<h2 id="scope"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/art/title-scope-dark.svg"><img src="assets/art/title-scope-light.svg" alt="The small print"></picture></h2>
 
-## Next milestones
+This is the showcase of a private, personal project. Horizon is based on Windows 11 and isn't a separate operating system. Windows is a Microsoft product, and no ISO, installer, app or licence is offered here. Horizon isn't claimed to work on every PC, or to be ready for production.
 
-- [ ] Repeat current-version restoration and upgrade tests.
-- [ ] Establish a reproducible build and verification pipeline.
-- [ ] Improve release authenticity and document security trade-offs.
-- [ ] Record a short demo of the setup, app manager and rollback.
+The pictures use mostly sample data, and the one of Horizon Apps is redrawn from the app's own layout.
 
-## Project scope
+<br>
 
-Personal, private engineering project. Windows is a Microsoft product. No Microsoft installation media or licence is being distributed here. No claims of compatibility with every PC, or of production readiness, are made.
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/art/goodnight-dark.svg">
+  <img src="assets/art/goodnight-light.svg" alt="Sol asleep on the horizon as the sun goes down" width="100%">
+</picture>
+</p>
