@@ -1,15 +1,12 @@
 <p>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../assets/art/app-terminal-dark.svg">
-  <img src="../assets/art/app-terminal-light.svg" alt="Terminal: PowerShell with a view" width="100%">
-</picture>
+<img src="../assets/art/app-terminal.svg" alt="Terminal: PowerShell with a view" width="100%">
 </p>
 
 [Horizon OS](../README.md) &nbsp;·&nbsp; [All apps](../README.md#apps) &nbsp;·&nbsp; Version 1.4.3, December 2026
 
 A clean terminal window with the look of a Linux desktop, for the PowerShell that Windows already has. It opens with a short animation, and Sol types along in the corner.
 
-<a href="../assets/screens/terminal.png"><img src="../assets/screens/terminal-panel.webp" alt="The Terminal window" width="100%"></a>
+<a href="../assets/screens/terminal.png"><img src="../assets/screens/terminal.webp" alt="The Terminal window" width="100%"></a>
 
 <br>
 
@@ -59,8 +56,5 @@ There are no tabs or split windows. Mouse clicks don't reach the programs inside
 Part of Horizon OS, a private, personal project. The app isn't offered for download and isn't digitally signed. Product names belong to their owners.
 
 <p>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../assets/art/goodnight-dark.svg">
-  <img src="../assets/art/goodnight-light.svg" alt="Sol asleep on the horizon as the sun goes down" width="100%">
-</picture>
+<img src="../assets/art/goodnight.svg" alt="Good night. Sol asleep on the horizon" width="100%">
 </p>

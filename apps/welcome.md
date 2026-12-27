@@ -1,15 +1,12 @@
 <p>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../assets/art/app-welcome-dark.svg">
-  <img src="../assets/art/app-welcome-light.svg" alt="Welcome: Setup, led by a cat" width="100%">
-</picture>
+<img src="../assets/art/app-welcome.svg" alt="Welcome: Setup, led by a cat" width="100%">
 </p>
 
 [Horizon OS](../README.md) &nbsp;·&nbsp; [All apps](../README.md#apps) &nbsp;·&nbsp; Version 2.5.4, December 2026
 
 The first thing you see in a new Horizon. Sol leads you from one question to the next while the sun comes up. On a Windows 11 you already use, Welcome can also move Horizon in, and out again.
 
-<a href="../assets/screens/welcome.png"><img src="../assets/screens/welcome-panel.webp" alt="The Welcome window" width="100%"></a>
+<a href="../assets/screens/welcome.png"><img src="../assets/screens/welcome.webp" alt="The Welcome window" width="100%"></a>
 
 <br>
 
@@ -60,8 +57,5 @@ Removing Horizon restores the settings and the look, but apps that were removed 
 Part of Horizon OS, a private, personal project. The app isn't offered for download and isn't digitally signed. Product names belong to their owners.
 
 <p>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../assets/art/goodnight-dark.svg">
-  <img src="../assets/art/goodnight-light.svg" alt="Sol asleep on the horizon as the sun goes down" width="100%">
-</picture>
+<img src="../assets/art/goodnight.svg" alt="Good night. Sol asleep on the horizon" width="100%">
 </p>

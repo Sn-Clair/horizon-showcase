@@ -1,15 +1,12 @@
 <p>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../assets/art/app-clock-dark.svg">
-  <img src="../assets/art/app-clock-light.svg" alt="Clock: Alarms that make themselves heard" width="100%">
-</picture>
+<img src="../assets/art/app-clock.svg" alt="Clock: Alarms that make themselves heard" width="100%">
 </p>
 
 [Horizon OS](../README.md) &nbsp;·&nbsp; [All apps](../README.md#apps) &nbsp;·&nbsp; Version 1.0.4, December 2026
 
 A clock, alarms, timers and a stopwatch in one window. Each timer is a small sun that sets as the time runs out.
 
-<a href="../assets/screens/clock.png"><img src="../assets/screens/clock-panel.webp" alt="The Clock window" width="100%"></a>
+<a href="../assets/screens/clock.png"><img src="../assets/screens/clock.webp" alt="The Clock window" width="100%"></a>
 
 <br>
 
@@ -56,8 +53,5 @@ An alarm can't wake a PC that is asleep or switched off. After a restart, alarms
 Part of Horizon OS, a private, personal project. The app isn't offered for download and isn't digitally signed. Product names belong to their owners.
 
 <p>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../assets/art/goodnight-dark.svg">
-  <img src="../assets/art/goodnight-light.svg" alt="Sol asleep on the horizon as the sun goes down" width="100%">
-</picture>
+<img src="../assets/art/goodnight.svg" alt="Good night. Sol asleep on the horizon" width="100%">
 </p>

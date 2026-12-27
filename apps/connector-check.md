@@ -1,8 +1,5 @@
 <p>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../assets/art/app-connector-check-dark.svg">
-  <img src="../assets/art/app-connector-check-light.svg" alt="Connector Check: Six pins, watched one by one" width="100%">
-</picture>
+<img src="../assets/art/app-connector-check.svg" alt="Connector Check: Six pins, watched one by one" width="100%">
 </p>
 
 [Horizon OS](../README.md) &nbsp;·&nbsp; [All apps](../README.md#apps) &nbsp;·&nbsp; Version 1.0.4, December 2026
@@ -11,7 +8,7 @@ Some powerful graphics cards use a plug with six power pins. If one makes poor c
 
 It supports the ASUS ROG Astral RTX 5080 and 5090 and the ROG Matrix RTX 5090, and has been tried on one of them. Most other cards don't measure the pins separately, so no program could show this.
 
-<a href="../assets/screens/connector-check.png"><img src="../assets/screens/connector-check-panel.webp" alt="The Connector Check window" width="100%"></a>
+<a href="../assets/screens/connector-check.png"><img src="../assets/screens/connector-check.webp" alt="The Connector Check window" width="100%"></a>
 
 The picture shows simulated measurements.
 
@@ -59,8 +56,5 @@ It watches only while it's open, and it never shuts anything down by itself. A g
 Part of Horizon OS, a private, personal project. The app isn't offered for download and isn't digitally signed. Product names belong to their owners.
 
 <p>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../assets/art/goodnight-dark.svg">
-  <img src="../assets/art/goodnight-light.svg" alt="Sol asleep on the horizon as the sun goes down" width="100%">
-</picture>
+<img src="../assets/art/goodnight.svg" alt="Good night. Sol asleep on the horizon" width="100%">
 </p>

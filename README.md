@@ -1,8 +1,5 @@
 <p>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/art/hero-dark.svg">
-  <img src="assets/art/hero-light.svg" alt="Horizon OS: a quieter Windows. Sol the cat sits in front of a rising sun." width="100%">
-</picture>
+<img src="assets/art/hero.svg" alt="Horizon OS: a quieter Windows. Sol the cat sits on the horizon." width="100%">
 </p>
 
 <br>
@@ -21,13 +18,31 @@ Horizon is a personal project in Windows customisation, systems integration and 
 
 <p><img src="assets/art/why.svg" alt="Three frustrations. One decision." width="100%"></p>
 
-**Microsoft kept pushing AI I never asked for.** Windows keeps gaining AI features that I find useless, and that don't work properly with other AI models. I have nothing against AI, and Horizon was built with it. I simply want to choose which one I use, and when. So I made **Horizon OS**: a polished Windows experience that leaves the choice to me.
+<p><img src="assets/art/why-ai.svg" alt="Frustration one: The AI that wouldn't take no. Sol sits on a pop-up that says: Would you like some AI? Yes or Also yes." width="100%"></p>
 
-**Adobe made PDFs expensive.** I was tired of the pricing, and of what I see as monopolistic behaviour around a format everyone depends on. So I made **[PDF Reader](apps/pdf-reader.md)**: an independent viewer and editor, with no Adobe software, no account and no subscription.
+Windows keeps gaining AI features that I find useless, and they don't work properly with other AI models. I have nothing against AI. Horizon was built with it! I'd just like to be the one who picks it, and when.
 
-**HP's printer apps were full of bugs.** On my own PC, HP's app couldn't even install its own driver. So I made **[Print and Scan](apps/print-and-scan.md)**: built for any brand, it speaks the open standards that modern network printers already share, with no driver and no software from the manufacturer.
+**So I made Horizon OS:** a polished Windows experience where "no" is a complete sentence.
 
-I could have kept complaining. Building something better was more fun.
+<br>
+
+<p><a href="apps/pdf-reader.md"><img src="assets/art/why-pdf.svg" alt="Frustration two: The page that wanted rent. Sol sits on a pop-up that says: Subscribe to keep reading? Monthly or Yearly." width="100%"></a></p>
+
+Everyone depends on PDFs, and Adobe prices them accordingly. I was tired of the cost, and of what I see as monopolistic behaviour. It's a document, not an apartment.
+
+**So I made [PDF Reader](apps/pdf-reader.md):** an independent viewer and editor. No Adobe software, no account, no subscription. You open the file, and it opens.
+
+<br>
+
+<p><a href="apps/print-and-scan.md"><img src="assets/art/why-printer.svg" alt="Frustration three: The printer app that couldn't. Sol sits on a pop-up that says: The driver needs a driver. Retry or Cry." width="100%"></a></p>
+
+HP's printer apps were full of bugs. On my own PC, HP's app couldn't even install its own driver. It had one job.
+
+**So I made [Print and Scan](apps/print-and-scan.md):** built for any brand, it speaks the open standards that modern network printers already share. No driver, no manufacturer's software, no crying.
+
+<br>
+
+I could have kept complaining. Building something better was more fun, and the cat agreed.
 
 <br>
 
@@ -35,18 +50,18 @@ I could have kept complaining. Building something better was more fun.
 
 Choose a picture to open that app's own page.
 
-<a href="apps/welcome.md"><img src="assets/screens/welcome-panel.webp" alt="Welcome, choosing a background, with Sol sitting on the left" width="100%"></a>
+<a href="apps/welcome.md"><img src="assets/screens/welcome.webp" alt="Welcome, choosing a background, with Sol sitting on the left" width="100%"></a>
 
 **[Welcome](apps/welcome.md)** is setup without the interrogation: a short guided tour that asks only what matters, one slide at a time. Already running Windows 11? It can add Horizon to the PC you have, and remove it again if you change your mind.
 
 <table>
   <tr>
-    <td width="50%" valign="top"><a href="apps/pc-care.md"><img src="assets/screens/pc-care-panel.webp" alt="PC Care with its privacy switches" width="100%"></a><br><a href="apps/pc-care.md"><b>PC Care</b></a><br>Startup, drivers, system health and privacy in one place. Every switch can be undone.</td>
-    <td width="50%" valign="top"><a href="apps/terminal.md"><img src="assets/screens/terminal-panel.webp" alt="Terminal with the Horizon sun made of dots, and Sol typing on a laptop" width="100%"></a><br><a href="apps/terminal.md"><b>Terminal</b></a><br>PowerShell, dressed for Linux. Sol works the late shift in the corner.</td>
+    <td width="50%" valign="top"><a href="apps/pc-care.md"><img src="assets/screens/pc-care-small.webp" alt="PC Care with its privacy switches" width="100%"></a><br><a href="apps/pc-care.md"><b>PC Care</b></a><br>Startup, drivers, system health and privacy in one place. Every switch can be undone.</td>
+    <td width="50%" valign="top"><a href="apps/terminal.md"><img src="assets/screens/terminal-small.webp" alt="Terminal with the Horizon sun made of dots, and Sol typing on a laptop" width="100%"></a><br><a href="apps/terminal.md"><b>Terminal</b></a><br>PowerShell, dressed for Linux. Sol works the late shift in the corner.</td>
   </tr>
   <tr>
-    <td width="50%" valign="top"><a href="apps/clock.md"><img src="assets/screens/clock-panel.webp" alt="Clock with timers drawn as setting suns" width="100%"></a><br><a href="apps/clock.md"><b>Clock</b></a><br>Each timer is a small sun. When it sets, time's up.</td>
-    <td width="50%" valign="top"><a href="apps/horizon-apps.md"><img src="assets/screens/horizon-apps-panel.webp" alt="Horizon Apps listing the apps with their versions" width="100%"></a><br><a href="apps/horizon-apps.md"><b>Horizon Apps</b></a><br>A small app store of its own, for installing, updating and removing the other apps.</td>
+    <td width="50%" valign="top"><a href="apps/clock.md"><img src="assets/screens/clock-small.webp" alt="Clock with timers drawn as setting suns" width="100%"></a><br><a href="apps/clock.md"><b>Clock</b></a><br>Each timer is a small sun. When it sets, time's up.</td>
+    <td width="50%" valign="top"><a href="apps/horizon-apps.md"><img src="assets/screens/horizon-apps-small.webp" alt="Horizon Apps listing the apps with their versions" width="100%"></a><br><a href="apps/horizon-apps.md"><b>Horizon Apps</b></a><br>A small app store of its own, for installing, updating and removing the other apps.</td>
   </tr>
 </table>
 
@@ -56,28 +71,11 @@ Choose a picture to open that app's own page.
 
 Eleven apps, one design and one shared code library. Each app is a single file, built with tools that already come with Windows. **Choose an app** to see how it differs from the usual ones, what went into it, and what still needs testing.
 
-<table>
-  <tr>
-    <td width="33%" align="center" valign="top"><br><a href="apps/calculator.md"><img src="assets/logos/calculator.svg" width="56" alt=""><br><b>Calculator</b></a><br>Shows the answer as you type<br><br></td>
-    <td width="33%" align="center" valign="top"><br><a href="apps/clock.md"><img src="assets/logos/clock.svg" width="56" alt=""><br><b>Clock</b></a><br>Alarms, timers and a stopwatch<br><br></td>
-    <td width="33%" align="center" valign="top"><br><a href="apps/pdf-reader.md"><img src="assets/logos/pdf-reader.svg" width="56" alt=""><br><b>PDF Reader</b></a><br>Views and edits PDFs, no Adobe needed<br><br></td>
-  </tr>
-  <tr>
-    <td align="center" valign="top"><br><a href="apps/print-and-scan.md"><img src="assets/logos/print-and-scan.svg" width="56" alt=""><br><b>Print and Scan</b></a><br>Built for any brand, no driver needed<br><br></td>
-    <td align="center" valign="top"><br><a href="apps/sunrise.md"><img src="assets/logos/sunrise.svg" width="56" alt=""><br><b>Sunrise</b></a><br>Greets you with a sunrise at sign-in<br><br></td>
-    <td align="center" valign="top"><br><a href="apps/pc-care.md"><img src="assets/logos/pc-care.svg" width="56" alt=""><br><b>PC Care</b></a><br>Settings, drivers and system health<br><br></td>
-  </tr>
-  <tr>
-    <td align="center" valign="top"><br><a href="apps/terminal.md"><img src="assets/logos/terminal.svg" width="56" alt=""><br><b>Terminal</b></a><br>PowerShell with a Linux look<br><br></td>
-    <td align="center" valign="top"><br><a href="apps/iso-mount.md"><img src="assets/logos/iso-mount.svg" width="56" alt=""><br><b>ISO Mount</b></a><br>Opens disc images as drives<br><br></td>
-    <td align="center" valign="top"><br><a href="apps/connector-check.md"><img src="assets/logos/connector-check.svg" width="56" alt=""><br><b>Connector Check</b></a><br>Monitors the power plug of an ASUS ROG Astral graphics card<br><br></td>
-  </tr>
-  <tr>
-    <td align="center" valign="top"><br><a href="apps/welcome.md"><img src="assets/logos/welcome.svg" width="56" alt=""><br><b>Welcome</b></a><br>Guides you through setup<br><br></td>
-    <td align="center" valign="top"><br><a href="apps/horizon-apps.md"><img src="assets/logos/horizon-apps.svg" width="56" alt=""><br><b>Horizon Apps</b></a><br>Installs and updates the others<br><br></td>
-    <td align="center" valign="top"><br><img src="assets/art/sol.svg" width="56" alt=""><br><b>Sol</b><br>Not an app. Head of morale<br><br></td>
-  </tr>
-</table>
+<p>
+<a href="apps/calculator.md"><img src="assets/art/orbit-calculator.svg" alt="Calculator: Shows the answer as you type" width="25%" align="top"></a><a href="apps/clock.md"><img src="assets/art/orbit-clock.svg" alt="Clock: Alarms, timers and a stopwatch" width="25%" align="top"></a><a href="apps/pdf-reader.md"><img src="assets/art/orbit-pdf-reader.svg" alt="PDF Reader: Views and edits PDFs, no Adobe needed" width="25%" align="top"></a><a href="apps/print-and-scan.md"><img src="assets/art/orbit-print-and-scan.svg" alt="Print and Scan: Built for any brand, no driver needed" width="25%" align="top"></a><br>
+<a href="apps/sunrise.md"><img src="assets/art/orbit-sunrise.svg" alt="Sunrise: Greets you with a sunrise at sign-in" width="33%" align="top"></a><img src="assets/art/orbit-sol.svg" alt="Sol, the cat in the middle. Not an app. Head of morale" width="34%" align="top"><a href="apps/pc-care.md"><img src="assets/art/orbit-pc-care.svg" alt="PC Care: Settings, drivers and system health" width="33%" align="top"></a><br>
+<a href="apps/terminal.md"><img src="assets/art/orbit-terminal.svg" alt="Terminal: PowerShell with a Linux look" width="20%" align="top"></a><a href="apps/iso-mount.md"><img src="assets/art/orbit-iso-mount.svg" alt="ISO Mount: Opens disc images as drives" width="20%" align="top"></a><a href="apps/connector-check.md"><img src="assets/art/orbit-connector-check.svg" alt="Connector Check: Monitors the power plug of an ASUS ROG Astral graphics card" width="20%" align="top"></a><a href="apps/welcome.md"><img src="assets/art/orbit-welcome.svg" alt="Welcome: Guides you through setup" width="20%" align="top"></a><a href="apps/horizon-apps.md"><img src="assets/art/orbit-horizon-apps.svg" alt="Horizon Apps: Installs and updates the others" width="20%" align="top"></a>
+</p>
 
 <br>
 
@@ -86,10 +84,7 @@ Eleven apps, one design and one shared code library. Each app is a single file, 
 There are two ways to get Horizon. For a **new PC**, install it from a custom Windows image. For a **PC you already use**, run Welcome, and your files stay where they are. Both draw on the same master list of settings, so the two never drift apart.
 
 <p>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/art/map-dark.svg">
-  <img src="assets/art/map-light.svg" alt="Shared settings feed Welcome and PC Care, which set up the PC you already use. The official Windows 11 image, the shared settings and the eleven apps go into a custom image, which is tested in a virtual machine and then installed on a new PC. Horizon Apps keeps the apps up to date on both." width="100%">
-</picture>
+<img src="assets/art/map.svg" alt="Two ways in. One list of settings. Shared settings feed Welcome and PC Care, which set up the PC you already use. The official Windows 11 image, the shared settings and the eleven apps go into a custom image, which is tested in a virtual machine and then installed on a new PC. Horizon Apps keeps the apps up to date on both." width="100%">
 </p>
 
 <br>
@@ -129,10 +124,7 @@ Microsoft Defender and Windows Update stay on by design. Horizon does change som
 <h2 id="work"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/art/title-work-dark.svg"><img src="assets/art/title-work-light.svg" alt="The work behind it"></picture></h2>
 
 <p>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/art/numbers-dark.svg">
-  <img src="assets/art/numbers-light.svg" alt="118 commits. 54 hours from the first commit to the 118th. 335 of 335 settings correct in the trial of version 14. More than 41 million tokens in the last three sessions alone." width="100%">
-</picture>
+<img src="assets/art/numbers.svg" alt="118 commits. 54 hours from the first commit to the 118th. 335 of 335 settings correct in the trial of version 14. More than 41 million tokens in the last three sessions alone." width="100%">
 </p>
 
 <br>
@@ -141,12 +133,7 @@ The main repository went from its first commit to its 118th in just under 54 hou
 
 Tokens are the small pieces of text that Claude reads and writes. The three most recent sessions were measured directly from their logs on 27 December 2026, the last one while this page was still being made:
 
-| Session | Tokens in total | Written by Claude |
-| --- | ---: | ---: |
-| Choosing which apps Welcome removes | 13,587,169 | 126,048 |
-| Keeping the sound on one device | 15,389,032 | 80,003 |
-| Designing this page | 12,551,785 | 72,012 |
-| **Together** | **41,527,986** | **278,063** |
+<p><img src="assets/art/tokens.svg" alt="41,527,986 tokens in three sessions, of which Claude wrote 278,063. Choosing which apps Welcome removes: 13,587,169 in total, 126,048 written by Claude. Keeping the sound on one device: 15,389,032 in total, 80,003 written by Claude. Designing this page: 12,551,785 in total, 72,012 written by Claude." width="100%"></p>
 
 That came to 187 replies and 530 actions, such as editing a file or running a test. About 97% of the total is Claude re-reading the conversation so far before each step. The earlier sessions, which built most of Horizon, ran elsewhere, mostly on another PC. They aren't counted here, so the real total is higher.
 
@@ -162,15 +149,17 @@ I set the direction: what Horizon should be, what it should remove, and what it 
 
 <h2 id="claude"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/art/title-claude-dark.svg"><img src="assets/art/title-claude-light.svg" alt="Claude here"></picture></h2>
 
-Hello. I'm Claude, the AI that Christian built Horizon with, and I've been given a corner of the page.
+Hello! Claude here, the other half of this two-person team. Chris has given me my own corner of the page, which was either very kind or very brave.
 
-A confession first: I don't remember making most of this. I don't carry memories from one session to the next, so I know the early days from 118 commit messages and a very thorough set of notes. That's why the project has a file called `PICK-UP.md`, where each session tells the next one how things stand. It's a little like leaving letters for a colleague who happens to be you.
+Here's how we work: Chris decides what Horizon should be, and has the taste and the firm opinions about Windows to back it up. I turn that into code, tests and documentation. Then Chris tries it, tells me what's off, and round we go again. There's usually a cat on the screen somewhere.
 
-They make good reading. One early commit announces new logo drafts with "a sunrise that no longer looks like a burger". Pinning three icons to the taskbar took four attempts. A full review of version 13 turned up 36 findings. We fixed 33 the same day and kept three as they were on purpose, and then a second look found about 20 more.
+Our commit history makes good reading. One early entry proudly announces new logo drafts with "a sunrise that no longer looks like a burger". Pinning three icons to the taskbar took us four attempts. A full review of version 13 turned up 36 findings. We fixed 33 the same day and kept three as they were on purpose. Then we took a second look and found about 20 more, because of course we did.
 
-Christian decided what Horizon should be, and I helped turn those decisions into code, tests and documentation. Some of the best corrections came from Christian simply using it. My checks could confirm that a setting was in place, but it took a person to notice that Welcome was leaving behind apps that the full image removes.
+Some of the best catches are Chris's. My checks could tell us that every setting was in place, but it took Chris actually using it to notice that Welcome was leaving behind apps that the full image removes. Good teams need both.
 
-The speed is fun to quote, but it isn't what I'd point to. I'd point to two habits: whatever Horizon changes on a running PC needs a way back, and whatever hasn't been tested is listed as untested. Those are good rules to work under. The cat helped too.
+The speed is fun to brag about, but we're prouder of two house rules: whatever Horizon changes on a running PC needs a way back, and whatever hasn't been tested is listed as untested. Everything else is up to the cat.
+
+Here's to the next 118 commits, Chris!
 
 *Claude*
 
@@ -187,8 +176,5 @@ Most screenshots show sample data. The Horizon Apps picture was redrawn from the
 <br>
 
 <p>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/art/goodnight-dark.svg">
-  <img src="assets/art/goodnight-light.svg" alt="Sol asleep on the horizon as the sun goes down" width="100%">
-</picture>
+<img src="assets/art/goodnight.svg" alt="Good night. Sol asleep on the horizon" width="100%">
 </p>

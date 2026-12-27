@@ -1,15 +1,12 @@
 <p>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../assets/art/app-pdf-reader-dark.svg">
-  <img src="../assets/art/app-pdf-reader-light.svg" alt="PDF Reader: View and edit PDFs, no Adobe needed" width="100%">
-</picture>
+<img src="../assets/art/app-pdf-reader.svg" alt="PDF Reader: View and edit PDFs, no Adobe needed" width="100%">
 </p>
 
 [Horizon OS](../README.md) &nbsp;·&nbsp; [All apps](../README.md#apps) &nbsp;·&nbsp; Version 1.0.5, December 2026
 
 Opens PDFs as tabs in one window, and edits them too. It was made out of frustration with Adobe's pricing, and with viewers that open a separate window for every file.
 
-<a href="../assets/screens/pdf-reader.png"><img src="../assets/screens/pdf-reader-panel.webp" alt="The PDF Reader window" width="100%"></a>
+<a href="../assets/screens/pdf-reader.png"><img src="../assets/screens/pdf-reader.webp" alt="The PDF Reader window" width="100%"></a>
 
 <br>
 
@@ -61,8 +58,5 @@ You can also highlight, draw, add notes, fill in forms, place a picture of your 
 Part of Horizon OS, a private, personal project. The app isn't offered for download and isn't digitally signed. Product names belong to their owners.
 
 <p>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../assets/art/goodnight-dark.svg">
-  <img src="../assets/art/goodnight-light.svg" alt="Sol asleep on the horizon as the sun goes down" width="100%">
-</picture>
+<img src="../assets/art/goodnight.svg" alt="Good night. Sol asleep on the horizon" width="100%">
 </p>

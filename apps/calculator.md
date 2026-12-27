@@ -1,15 +1,12 @@
 <p>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../assets/art/app-calculator-dark.svg">
-  <img src="../assets/art/app-calculator-light.svg" alt="Calculator: The answer, before you press equals" width="100%">
-</picture>
+<img src="../assets/art/app-calculator.svg" alt="Calculator: The answer, before you press equals" width="100%">
 </p>
 
 [Horizon OS](../README.md) &nbsp;·&nbsp; [All apps](../README.md#apps) &nbsp;·&nbsp; Version 1.0.3, December 2026
 
 Type a calculation the way you would write it, and the answer appears as you go. Horizon leaves out Microsoft's Calculator, so this one had to earn its place.
 
-<a href="../assets/screens/calculator.png"><img src="../assets/screens/calculator-panel.webp" alt="The Calculator window" width="100%"></a>
+<a href="../assets/screens/calculator.png"><img src="../assets/screens/calculator.webp" alt="The Calculator window" width="100%"></a>
 
 <br>
 
@@ -55,8 +52,5 @@ It sticks to calculating: no graphs, and no unit or currency converter. The hist
 Part of Horizon OS, a private, personal project. The app isn't offered for download and isn't digitally signed. Product names belong to their owners.
 
 <p>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../assets/art/goodnight-dark.svg">
-  <img src="../assets/art/goodnight-light.svg" alt="Sol asleep on the horizon as the sun goes down" width="100%">
-</picture>
+<img src="../assets/art/goodnight.svg" alt="Good night. Sol asleep on the horizon" width="100%">
 </p>
