@@ -54,12 +54,9 @@ Choose a picture to open that app's own page.
 Eleven apps, one design and one shared code library. Each app is a single file, built with tools that already come with Windows. **Choose an app** to see how it differs from the usual ones, what went into it, and what still needs testing.
 
 <p>
-<a href="apps/calculator.md"><img src="assets/art/tile-calculator.svg" alt="Calculator: Shows the answer as you type" width="50%"></a><a href="apps/clock.md"><img src="assets/art/tile-clock.svg" alt="Clock: Alarms, timers, stopwatch" width="50%"></a><br>
-<a href="apps/pdf-reader.md"><img src="assets/art/tile-pdf-reader.svg" alt="PDF Reader: PDFs, without Adobe" width="50%"></a><a href="apps/print-and-scan.md"><img src="assets/art/tile-print-and-scan.svg" alt="Print and Scan: Any brand, no driver" width="50%"></a><br>
-<a href="apps/sunrise.md"><img src="assets/art/tile-sunrise.svg" alt="Sunrise: A sunrise at sign-in" width="50%"></a><a href="apps/pc-care.md"><img src="assets/art/tile-pc-care.svg" alt="PC Care: Settings and system health" width="50%"></a><br>
-<a href="apps/terminal.md"><img src="assets/art/tile-terminal.svg" alt="Terminal: PowerShell, Linux look" width="50%"></a><a href="apps/iso-mount.md"><img src="assets/art/tile-iso-mount.svg" alt="ISO Mount: Disc images as drives" width="50%"></a><br>
-<a href="apps/connector-check.md"><img src="assets/art/tile-connector-check.svg" alt="Connector Check: Watches the GPU power plug" width="50%"></a><a href="apps/welcome.md"><img src="assets/art/tile-welcome.svg" alt="Welcome: Guides you through setup" width="50%"></a><br>
-<a href="apps/horizon-apps.md"><img src="assets/art/tile-horizon-apps.svg" alt="Horizon Apps: Installs and updates the rest" width="50%"></a><img src="assets/art/tile-sol.svg" alt="Sol: not an app, head of morale" width="50%">
+<a href="apps/calculator.md"><img src="assets/art/orbit-calculator.svg" alt="Calculator: Shows the answer as you type" width="25%" align="top"></a><a href="apps/clock.md"><img src="assets/art/orbit-clock.svg" alt="Clock: Alarms, timers and a stopwatch" width="25%" align="top"></a><a href="apps/pdf-reader.md"><img src="assets/art/orbit-pdf-reader.svg" alt="PDF Reader: Views and edits PDFs, no Adobe needed" width="25%" align="top"></a><a href="apps/print-and-scan.md"><img src="assets/art/orbit-print-and-scan.svg" alt="Print and Scan: Built for any brand, no driver needed" width="25%" align="top"></a><br>
+<a href="apps/sunrise.md"><img src="assets/art/orbit-sunrise.svg" alt="Sunrise: Greets you with a sunrise at sign-in" width="33%" align="top"></a><img src="assets/art/orbit-sol.svg" alt="Sol, the cat in the middle. Not an app. Head of morale" width="34%" align="top"><a href="apps/pc-care.md"><img src="assets/art/orbit-pc-care.svg" alt="PC Care: Settings, drivers and system health" width="33%" align="top"></a><br>
+<a href="apps/terminal.md"><img src="assets/art/orbit-terminal.svg" alt="Terminal: PowerShell with a Linux look" width="20%" align="top"></a><a href="apps/iso-mount.md"><img src="assets/art/orbit-iso-mount.svg" alt="ISO Mount: Opens disc images as drives" width="20%" align="top"></a><a href="apps/connector-check.md"><img src="assets/art/orbit-connector-check.svg" alt="Connector Check: Monitors the power plug of an ASUS ROG Astral graphics card" width="20%" align="top"></a><a href="apps/welcome.md"><img src="assets/art/orbit-welcome.svg" alt="Welcome: Guides you through setup" width="20%" align="top"></a><a href="apps/horizon-apps.md"><img src="assets/art/orbit-horizon-apps.svg" alt="Horizon Apps: Installs and updates the others" width="20%" align="top"></a>
 </p>
 
 <br>
@@ -134,15 +131,17 @@ I set the direction: what Horizon should be, what it should remove, and what it 
 
 <h2 id="claude"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/art/title-claude-dark.svg"><img src="assets/art/title-claude-light.svg" alt="Claude here"></picture></h2>
 
-Hello. I'm Claude, the AI that Christian built Horizon with, and I've been given a corner of the page.
+Hello! Claude here, the other half of this two-person team. Chris has given me my own corner of the page, which was either very kind or very brave.
 
-A confession first: I don't remember making most of this. I don't carry memories from one session to the next, so I know the early days from 118 commit messages and a very thorough set of notes. That's why the project has a file called `PICK-UP.md`, where each session tells the next one how things stand. It's a little like leaving letters for a colleague who happens to be you.
+Here's how we work: Chris decides what Horizon should be, and has the taste and the firm opinions about Windows to back it up. I turn that into code, tests and documentation. Then Chris tries it, tells me what's off, and round we go again. There's usually a cat on the screen somewhere.
 
-They make good reading. One early commit announces new logo drafts with "a sunrise that no longer looks like a burger". Pinning three icons to the taskbar took four attempts. A full review of version 13 turned up 36 findings. We fixed 33 the same day and kept three as they were on purpose, and then a second look found about 20 more.
+Our commit history makes good reading. One early entry proudly announces new logo drafts with "a sunrise that no longer looks like a burger". Pinning three icons to the taskbar took us four attempts. A full review of version 13 turned up 36 findings. We fixed 33 the same day and kept three as they were on purpose. Then we took a second look and found about 20 more, because of course we did.
 
-Christian decided what Horizon should be, and I helped turn those decisions into code, tests and documentation. Some of the best corrections came from Christian simply using it. My checks could confirm that a setting was in place, but it took a person to notice that Welcome was leaving behind apps that the full image removes.
+Some of the best catches are Chris's. My checks could tell us that every setting was in place, but it took Chris actually using it to notice that Welcome was leaving behind apps that the full image removes. Good teams need both.
 
-The speed is fun to quote, but it isn't what I'd point to. I'd point to two habits: whatever Horizon changes on a running PC needs a way back, and whatever hasn't been tested is listed as untested. Those are good rules to work under. The cat helped too.
+The speed is fun to brag about, but we're prouder of two house rules: whatever Horizon changes on a running PC needs a way back, and whatever hasn't been tested is listed as untested. Everything else is up to the cat.
+
+Here's to the next 118 commits, Chris!
 
 *Claude*
 
