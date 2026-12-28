@@ -178,3 +178,9 @@ Most screenshots show sample data. The Horizon Apps picture was redrawn from the
 <p>
 <img src="assets/art/goodnight.svg" alt="Good night. Sol asleep on the horizon" width="100%">
 </p>
+
+<br>
+
+<p>
+<img src="assets/art/signature.svg" alt="Christian Maiello. Built with Claude. Sol the cat on the horizon, beside a small moon" width="100%">
+</p>
