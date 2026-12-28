@@ -4,7 +4,7 @@
 
 <br>
 
-Horizon takes Windows 11 Pro and turns the volume down. The adverts, Copilot, Edge and the apps nobody asked for are gone. In their place are a calm, consistent design, eleven purpose-built apps, and a resident cat named Sol.
+Horizon takes Windows 11 Pro and turns the volume down. The adverts, Copilot, Edge and the apps nobody asked for are gone. In their place are a calm, consistent design, ten purpose-built apps, and a resident cat named Sol.
 
 Underneath, it's still genuine Windows, so updates, drivers and games work as usual.
 
@@ -50,9 +50,9 @@ I could have kept complaining. Building something better was more fun, and the c
 
 Choose a picture to open that app's own page.
 
-<a href="apps/welcome.md"><img src="assets/screens/welcome.webp" alt="Welcome, choosing a background, with Sol sitting on the left" width="100%"></a>
+<a href="apps/welcome.md"><img src="assets/screens/welcome-ufo.gif" alt="Welcome: Sol wakes up on his little planet, a UFO picks him up, and he flies to the first question" width="100%"></a>
 
-**[Welcome](apps/welcome.md)** is setup without the interrogation: a short guided tour that asks only what matters, one slide at a time. Already running Windows 11? It can add Horizon to the PC you have, and remove it again if you change your mind.
+**[Welcome](apps/welcome.md)** is setup without the interrogation: ten short steps that ask only what matters. Sol sleeps on his own little planet until you wake him, and then commutes by UFO. Already running Windows 11? It can add Horizon to the PC you have, and remove it again if you change your mind.
 
 <table>
   <tr>
@@ -63,18 +63,39 @@ Choose a picture to open that app's own page.
     <td width="50%" valign="top"><a href="apps/clock.md"><img src="assets/screens/clock-small.webp" alt="Clock with timers drawn as setting suns" width="100%"></a><br><a href="apps/clock.md"><b>Clock</b></a><br>Each timer is a small sun. When it sets, time's up.</td>
     <td width="50%" valign="top"><a href="apps/horizon-apps.md"><img src="assets/screens/horizon-apps-small.webp" alt="Horizon Apps listing the apps with their versions" width="100%"></a><br><a href="apps/horizon-apps.md"><b>Horizon Apps</b></a><br>A small app store of its own, for installing, updating and removing the other apps.</td>
   </tr>
+  <tr>
+    <td width="50%" valign="top"><a href="apps/print-and-scan.md"><img src="assets/screens/print-and-scan-small.webp" alt="Print and Scan with its preview and margins" width="100%"></a><br><a href="apps/print-and-scan.md"><b>Print and Scan</b></a><br>No driver, your own margins, and a preview that keeps its promises.</td>
+    <td width="50%" valign="top"><a href="apps/calculator.md"><img src="assets/screens/calculator-small.webp" alt="Calculator with its scientific keys and history" width="100%"></a><br><a href="apps/calculator.md"><b>Calculator</b></a><br>The answer appears while you're still typing.</td>
+  </tr>
 </table>
 
 <br>
 
-<h2 id="apps"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/art/title-apps-dark.svg"><img src="assets/art/title-apps-light.svg" alt="Eleven small apps"></picture></h2>
+**Five views** come with it, in 4K and ultrawide. Every dot is calculated by a script, so there isn't a downloaded picture among them.
 
-Eleven apps, one design and one shared code library. Each app is a single file, built with tools that already come with Windows. **Choose an app** to see how it differs from the usual ones, what went into it, and what still needs testing.
+<table>
+  <tr>
+    <td width="33%" valign="top"><img src="assets/screens/background-horizon.webp" alt="Horizon: a low sun behind a dark planet" width="100%"><br><b>Horizon</b></td>
+    <td width="33%" valign="top"><img src="assets/screens/background-little-planet.webp" alt="Little planet: Sol asleep on his ringed world" width="100%"><br><b>Little planet</b></td>
+    <td width="33%" valign="top"><img src="assets/screens/background-dunes.webp" alt="Dunes: a desert at dusk" width="100%"><br><b>Dunes</b></td>
+  </tr>
+  <tr>
+    <td valign="top"><img src="assets/screens/background-northern-lights.webp" alt="Northern lights over still water" width="100%"><br><b>Northern lights</b></td>
+    <td valign="top"><img src="assets/screens/background-ribbons.webp" alt="Ribbons: folded bands of light" width="100%"><br><b>Ribbons</b></td>
+    <td valign="middle">Yes, that's Sol on the second one. He was there first.</td>
+  </tr>
+</table>
+
+<br>
+
+<h2 id="apps"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/art/title-apps-dark.svg"><img src="assets/art/title-apps-light.svg" alt="Ten small apps"></picture></h2>
+
+Ten apps, one design and one shared code library. Each has a sky of its own, made of dots, and the same cat sitting in it. Each app is a single file, built with tools that already come with Windows. **Choose an app** to see how it differs from the usual ones, what went into it, and what still needs testing.
 
 <p>
 <a href="apps/calculator.md"><img src="assets/art/orbit-calculator.svg" alt="Calculator: Shows the answer as you type" width="25%" align="top"></a><a href="apps/clock.md"><img src="assets/art/orbit-clock.svg" alt="Clock: Alarms, timers and a stopwatch" width="25%" align="top"></a><a href="apps/pdf-reader.md"><img src="assets/art/orbit-pdf-reader.svg" alt="PDF Reader: Views and edits PDFs, no Adobe needed" width="25%" align="top"></a><a href="apps/print-and-scan.md"><img src="assets/art/orbit-print-and-scan.svg" alt="Print and Scan: Built for any brand, no driver needed" width="25%" align="top"></a><br>
 <a href="apps/sunrise.md"><img src="assets/art/orbit-sunrise.svg" alt="Sunrise: Greets you with a sunrise at sign-in" width="33%" align="top"></a><img src="assets/art/orbit-sol.svg" alt="Sol, the cat in the middle. Not an app. Head of morale" width="34%" align="top"><a href="apps/pc-care.md"><img src="assets/art/orbit-pc-care.svg" alt="PC Care: Settings, drivers and system health" width="33%" align="top"></a><br>
-<a href="apps/terminal.md"><img src="assets/art/orbit-terminal.svg" alt="Terminal: PowerShell with a Linux look" width="20%" align="top"></a><a href="apps/iso-mount.md"><img src="assets/art/orbit-iso-mount.svg" alt="ISO Mount: Opens disc images as drives" width="20%" align="top"></a><a href="apps/connector-check.md"><img src="assets/art/orbit-connector-check.svg" alt="Connector Check: Monitors the power plug of an ASUS ROG Astral graphics card" width="20%" align="top"></a><a href="apps/welcome.md"><img src="assets/art/orbit-welcome.svg" alt="Welcome: Guides you through setup" width="20%" align="top"></a><a href="apps/horizon-apps.md"><img src="assets/art/orbit-horizon-apps.svg" alt="Horizon Apps: Installs and updates the others" width="20%" align="top"></a>
+<a href="apps/terminal.md"><img src="assets/art/orbit-terminal.svg" alt="Terminal: PowerShell with a Linux look" width="25%" align="top"></a><a href="apps/iso-mount.md"><img src="assets/art/orbit-iso-mount.svg" alt="ISO Mount: Opens disc images as drives" width="25%" align="top"></a><a href="apps/welcome.md"><img src="assets/art/orbit-welcome.svg" alt="Welcome: Guides you through setup" width="25%" align="top"></a><a href="apps/horizon-apps.md"><img src="assets/art/orbit-horizon-apps.svg" alt="Horizon Apps: Installs and updates the others" width="25%" align="top"></a>
 </p>
 
 <br>
@@ -84,7 +105,7 @@ Eleven apps, one design and one shared code library. Each app is a single file, 
 There are two ways to get Horizon. For a **new PC**, install it from a custom Windows image. For a **PC you already use**, run Welcome, and your files stay where they are. Both draw on the same master list of settings, so the two never drift apart.
 
 <p>
-<img src="assets/art/map.svg" alt="Two ways in. One list of settings. Shared settings feed Welcome and PC Care, which set up the PC you already use. The official Windows 11 image, the shared settings and the eleven apps go into a custom image, which is tested in a virtual machine and then installed on a new PC. Horizon Apps keeps the apps up to date on both." width="100%">
+<img src="assets/art/map.svg" alt="Two ways in. One list of settings. Shared settings feed Welcome and PC Care, which set up the PC you already use. The official Windows 11 image, the shared settings and the ten apps go into a custom image, which is tested in a virtual machine and then installed on a new PC. Horizon Apps keeps the apps up to date on both." width="100%">
 </p>
 
 <br>
@@ -93,7 +114,7 @@ There are two ways to get Horizon. For a **new PC**, install it from a custom Wi
 | --- | --- |
 | **Deployment** | PowerShell scripts turn official Microsoft media into a custom installation image, then check the result |
 | **Configuration** | One master list of settings drives the image, Welcome and PC Care, with documented ways to undo changes |
-| **Applications** | Eleven C# apps built on one shared WPF library |
+| **Applications** | Ten C# apps built on one shared WPF library |
 | **Updates** | Versioned releases from a private repository, with every download checked against its SHA-256 checksum |
 | **Maintenance** | Build scripts, a written handbook, a record of decisions, and tests for both the project structure and the apps |
 
@@ -106,10 +127,12 @@ There are two ways to get Horizon. For a **new PC**, install it from a custom Wi
 - [x] Horizon v14 was installed in a virtual machine on 25 December 2026, and all 335 settings were correct
 - [x] Welcome added Horizon to a real laptop and removed it again, using an earlier release
 - [x] Print and Scan printed on both sides and right to the edge on a real HP printer
+- [x] The new versions of all ten apps were tested next to the old ones on Windows machines in the cloud, and nothing got worse
 - [x] Downloads are checked for integrity, sign-in tokens are protected by Windows, and every release has a version number
 
 **Next**
 
+- [ ] See the new look and the UFO on real screens
 - [ ] Repeat the removal test with the current version of Welcome
 - [ ] Install from a physical USB stick, and on a wider range of hardware
 - [ ] Print and scan with real printers from other brands, which have only been simulated so far
@@ -129,7 +152,7 @@ Microsoft Defender and Windows Update stay on by design. Horizon does change som
 
 <br>
 
-The main repository went from its first commit to its 118th in just under 54 hours, between 24 and 26 December 2026. In that time the Windows image reached version 14, and all eleven apps had a working first version or better.
+The main repository went from its first commit to its 118th in just under 54 hours, between 24 and 26 December 2026. In that time the Windows image reached version 14, and every app had a working first version or better.
 
 Tokens are the small pieces of text that Claude reads and writes. The three most recent sessions were measured directly from their logs on 27 December 2026, the last one while this page was still being made:
 
@@ -171,7 +194,7 @@ This page presents a private, personal project. Horizon is a customised Windows 
 
 Opinions about other companies are my own, and product names belong to their owners.
 
-Most screenshots show sample data. The Horizon Apps picture was redrawn from the app's own layout.
+The screenshots show sample data.
 
 <br>
 

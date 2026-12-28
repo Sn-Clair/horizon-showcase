@@ -2,7 +2,7 @@
 <img src="../assets/art/app-horizon-apps.svg" alt="Horizon Apps: A small shop that never shouts" width="100%">
 </p>
 
-[Horizon OS](../README.md) &nbsp;·&nbsp; [All apps](../README.md#apps) &nbsp;·&nbsp; Version 1.1.4, December 2026
+[Horizon OS](../README.md) &nbsp;·&nbsp; [All apps](../README.md#apps) &nbsp;·&nbsp; Version 1.3.0, December 2026
 
 Installs, updates and removes the other Horizon apps. Open it, and it shows what's new. Close it, and it's gone.
 
@@ -27,7 +27,9 @@ Installs, updates and removes the other Horizon apps. Open it, and it shows what
 
 **Every download is checked.** Each app has a fingerprint, its SHA-256 checksum. The file is checked again after it has been copied to its protected place, so a file swapped on the way would be noticed.
 
-**All or nothing.** If any step of an update fails, the old version goes back. Even an app that is open can be updated, and the new version is there the next time you start it.
+**All or nothing.** If any step of an update fails, the old version goes back. Even an app that is open can be updated, this one included.
+
+**The update that worked and said it didn't.** Asked to update itself, the app did so perfectly, then reported that Windows hadn't allowed it. Windows had given it the version number of the copy still running in memory. Now it checks the file itself, closes, and opens again as the new version.
 
 **One plus sign.** Some downloads failed with "access denied", and others didn't. The cause was a single character in a web address, which was converted when it should have been left alone. It took a real download on a real laptop to find it.
 
@@ -43,6 +45,7 @@ It doesn't update Windows, drivers or other programs, and it can't remove itself
 
 - [x] Signing in, installing, updating, damaged downloads and uninstalling, with a simulated GitHub
 - [x] Signing in to the real GitHub, and installing two apps from it
+- [x] Updating itself on a Windows machine in the cloud
 - [ ] Updating itself on a real PC
 - [ ] Uninstalling an app from a real PC
 

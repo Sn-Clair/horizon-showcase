@@ -2,7 +2,7 @@
 <img src="../assets/art/app-terminal.svg" alt="Terminal: PowerShell with a view" width="100%">
 </p>
 
-[Horizon OS](../README.md) &nbsp;·&nbsp; [All apps](../README.md#apps) &nbsp;·&nbsp; Version 1.4.3, December 2026
+[Horizon OS](../README.md) &nbsp;·&nbsp; [All apps](../README.md#apps) &nbsp;·&nbsp; Version 1.6.0, December 2026
 
 A clean terminal window with the look of a Linux desktop, for the PowerShell that Windows already has. It opens with a short animation, and Sol types along in the corner.
 

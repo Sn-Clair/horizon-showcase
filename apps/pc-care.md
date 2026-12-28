@@ -2,11 +2,13 @@
 <img src="../assets/art/app-pc-care.svg" alt="PC Care: Maintenance without the mystery" width="100%">
 </p>
 
-[Horizon OS](../README.md) &nbsp;·&nbsp; [All apps](../README.md#apps) &nbsp;·&nbsp; Version 2.1.13, December 2026
+[Horizon OS](../README.md) &nbsp;·&nbsp; [All apps](../README.md#apps) &nbsp;·&nbsp; Version 2.4.0, December 2026
 
 Startup programs, drivers, system health, privacy settings and unwanted apps, all in one place. It was first two separate apps, which were joined and extended.
 
 <a href="../assets/screens/pc-care.png"><img src="../assets/screens/pc-care.webp" alt="The PC Care window" width="100%"></a>
+
+A heartbeat runs through its green sky.
 
 <br>
 

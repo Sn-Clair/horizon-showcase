@@ -2,7 +2,7 @@
 <img src="../assets/art/app-pdf-reader.svg" alt="PDF Reader: View and edit PDFs, no Adobe needed" width="100%">
 </p>
 
-[Horizon OS](../README.md) &nbsp;·&nbsp; [All apps](../README.md#apps) &nbsp;·&nbsp; Version 1.0.5, December 2026
+[Horizon OS](../README.md) &nbsp;·&nbsp; [All apps](../README.md#apps) &nbsp;·&nbsp; Version 1.3.0, December 2026
 
 Opens PDFs as tabs in one window, and edits them too. It was made out of frustration with Adobe's pricing, and with viewers that open a separate window for every file.
 
@@ -30,6 +30,8 @@ You can also highlight, draw, add notes, fill in forms, place a picture of your 
 **Careful saving.** Nothing in your file changes until you press Save. The new version is then written next to the old one and swapped in at the end, so a crash can't leave you with half a PDF.
 
 **The missing letter problem.** Many PDFs contain only the letters they use. When you type a new one, the app reads its own work back, tries another font if a letter is missing, and tells you if none fits.
+
+**Friends with the printer.** Ctrl+P hands the page to [Print and Scan](print-and-scan.md), including changes you haven't saved yet. If that app isn't there, Windows' own print window opens instead.
 
 **A shutdown that waits.** An early version lost unsaved changes when Windows shut down. Now the app asks Windows to wait, and asks you what to do.
 
