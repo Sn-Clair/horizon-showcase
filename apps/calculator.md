@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-<a href="../README.md">Horizon OS</a> &nbsp;·&nbsp; <a href="../README.md#apps">All apps</a> &nbsp;·&nbsp; Version 1.2.0 &nbsp;·&nbsp; December 2026 &nbsp;·&nbsp; One file, for Windows 11
+<a href="../README.md">Horizon OS</a> &nbsp;·&nbsp; <a href="../README.md#apps">All apps</a> &nbsp;·&nbsp; Version 1.3.0 &nbsp;·&nbsp; December 2026 &nbsp;·&nbsp; One file, for Windows 11
 </p>
 
 Type a calculation the way you would write it, and the answer appears as you go. Horizon leaves out Microsoft's Calculator, so this one had to earn its place.

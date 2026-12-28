@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-<a href="../README.md">Horizon OS</a> &nbsp;·&nbsp; <a href="../README.md#apps">All apps</a> &nbsp;·&nbsp; Version 1.2.0 &nbsp;·&nbsp; December 2026 &nbsp;·&nbsp; One file, for Windows 11
+<a href="../README.md">Horizon OS</a> &nbsp;·&nbsp; <a href="../README.md#apps">All apps</a> &nbsp;·&nbsp; Version 1.3.0 &nbsp;·&nbsp; December 2026 &nbsp;·&nbsp; One file, for Windows 11
 </p>
 
 You sign in, and Sol is asleep on the horizon. The sun rises, Sol wakes up, stretches and looks around, and the picture fades into your desktop.

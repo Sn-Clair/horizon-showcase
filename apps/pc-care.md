@@ -3,14 +3,14 @@
 </p>
 
 <p align="center">
-<a href="../README.md">Horizon OS</a> &nbsp;·&nbsp; <a href="../README.md#apps">All apps</a> &nbsp;·&nbsp; Version 2.4.0 &nbsp;·&nbsp; December 2026 &nbsp;·&nbsp; One file, for Windows 11
+<a href="../README.md">Horizon OS</a> &nbsp;·&nbsp; <a href="../README.md#apps">All apps</a> &nbsp;·&nbsp; Version 2.5.0 &nbsp;·&nbsp; December 2026 &nbsp;·&nbsp; One file, for Windows 11
 </p>
 
 Startup programs, drivers, system health, privacy settings and unwanted apps, all in one place. It was first two separate apps, which were joined and extended.
 
 <a href="../assets/screens/pc-care.png"><img src="../assets/screens/pc-care.webp" alt="The PC Care window" width="100%"></a>
 
-A heartbeat runs through its green sky.
+A heartbeat runs through its sky.
 
 <br>
 
@@ -22,6 +22,8 @@ A heartbeat runs through its green sky.
 | May change settings without a way back | Remembers each earlier value, and puts exactly that one back |
 | May install drivers from its own collection | Compares yours with official sources, opens the official page and leaves the decision to you |
 | Often treats the newest driver as the best | Calls an update safe only once it has been out for 14 days |
+
+It finds devices that were unplugged long ago and drivers that nothing uses any more, and removes the ones you choose. A copy of each driver is kept, so it can come back.
 
 It also shows more startup entries than Task Manager does, and reads each drive's temperature, remaining life and warnings.
 
@@ -58,12 +60,14 @@ It never downloads or installs drivers. Microsoft apps that it removes don't com
 
 - [x] 54 checks with administrator rights in the virtual machine trial of Horizon v14
 - [x] Drive health compared with Windows' own figures on three real drives
+- [x] An unused driver removed on a Windows machine in the cloud, and put back from its copy
 
     </td>
     <td width="50%" valign="top">
 
 **Still to do**
 
+- [ ] Removing old graphics drivers on a real PC
 - [ ] The full administrator test on a real PC
 - [ ] Failing drives, which have only been simulated
 
