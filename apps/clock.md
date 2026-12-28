@@ -2,11 +2,13 @@
 <img src="../assets/art/app-clock.svg" alt="Clock: Alarms that make themselves heard" width="100%">
 </p>
 
-[Horizon OS](../README.md) &nbsp;·&nbsp; [All apps](../README.md#apps) &nbsp;·&nbsp; Version 1.0.4, December 2026
+[Horizon OS](../README.md) &nbsp;·&nbsp; [All apps](../README.md#apps) &nbsp;·&nbsp; Version 1.2.0, December 2026
 
 A clock, alarms, timers and a stopwatch in one window. Each timer is a small sun that sets as the time runs out.
 
 <a href="../assets/screens/clock.png"><img src="../assets/screens/clock.webp" alt="The Clock window" width="100%"></a>
+
+The sun in its sky stands where it really is at this hour. At night, there is the moon.
 
 <br>
 

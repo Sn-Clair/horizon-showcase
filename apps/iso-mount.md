@@ -2,11 +2,13 @@
 <img src="../assets/art/app-iso-mount.svg" alt="ISO Mount: From 99 seconds to a blink" width="100%">
 </p>
 
-[Horizon OS](../README.md) &nbsp;·&nbsp; [All apps](../README.md#apps) &nbsp;·&nbsp; Version 1.0.5, December 2026
+[Horizon OS](../README.md) &nbsp;·&nbsp; [All apps](../README.md#apps) &nbsp;·&nbsp; Version 1.2.0, December 2026
 
 Opens a disc image as a drive, right away. There's no driver and no service, just a feature that Windows already has, reached by a shorter path.
 
 <a href="../assets/screens/iso-mount.png"><img src="../assets/screens/iso-mount.webp" alt="The ISO Mount window" width="100%"></a>
+
+A ringed planet turns behind the menu. The ring is, of course, also a disc.
 
 <br>
 
@@ -55,7 +57,7 @@ It opens ISO files, and IMG files with the same content. Windows can't read BIN/
 
 <br>
 
-[Previous: Terminal](terminal.md) &nbsp;·&nbsp; [All apps](../README.md#apps) &nbsp;·&nbsp; [Next: Connector Check](connector-check.md)
+[Previous: Terminal](terminal.md) &nbsp;·&nbsp; [All apps](../README.md#apps) &nbsp;·&nbsp; [Next: Welcome](welcome.md)
 
 Part of Horizon OS, a private, personal project. The app isn't offered for download and isn't digitally signed. Product names belong to their owners.
 

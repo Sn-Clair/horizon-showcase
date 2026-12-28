@@ -2,7 +2,7 @@
 <img src="../assets/art/app-print-and-scan.svg" alt="Print and Scan: One app, built for any brand" width="100%">
 </p>
 
-[Horizon OS](../README.md) &nbsp;·&nbsp; [All apps](../README.md#apps) &nbsp;·&nbsp; Version 1.2.5, December 2026
+[Horizon OS](../README.md) &nbsp;·&nbsp; [All apps](../README.md#apps) &nbsp;·&nbsp; Version 1.5.0, December 2026
 
 Prints and scans over your home network, with no driver and no software from the printer's manufacturer. It began when HP's own app couldn't install its own driver.
 
@@ -31,6 +31,10 @@ Prints and scans over your home network, with no driver and no software from the
 
 **Knowing when to say "look first".** If a printer goes silent after it has received everything, the app doesn't claim that printing failed. It asks you to check the paper, so you don't print twice.
 
+**Your margins, not ours.** Pages can be fitted, filled, printed at their real size or at any percentage, with margins to the millimetre and nine places on the paper. The preview and the print are drawn by the same code, so what you see is what comes out.
+
+**One right-click away.** PDFs, pictures and text files can be printed from Explorer's menu, while a double-click still opens whatever you chose for it. Our first attempt quietly changed that double-click for two kinds of files. A test noticed before anyone else did.
+
 **Trusting nobody.** Anything on a network can call itself a printer. Answers are therefore limited in size and treated as plain data.
 
 <br>
@@ -45,6 +49,8 @@ It doesn't work with printers connected only by USB, or with older ones that nee
 
 - [x] Both sides, and borderless to all four edges, on paper with a real HP printer
 - [x] Printing and scanning with two simulated printers of another brand
+- [x] Own margins, sizes and positions with a simulated printer, and the right-click menu on a real Windows
+- [ ] Own margins on paper
 - [ ] Real printers from other brands
 - [ ] Scanning real pages through the document feeder
 

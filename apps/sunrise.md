@@ -2,7 +2,7 @@
 <img src="../assets/art/app-sunrise.svg" alt="Sunrise: Four seconds of good morning" width="100%">
 </p>
 
-[Horizon OS](../README.md) &nbsp;·&nbsp; [All apps](../README.md#apps) &nbsp;·&nbsp; Version 1.0.4, December 2026
+[Horizon OS](../README.md) &nbsp;·&nbsp; [All apps](../README.md#apps) &nbsp;·&nbsp; Version 1.2.0, December 2026
 
 You sign in, and Sol is asleep on the horizon. The sun rises, Sol wakes up, stretches and looks around, and the picture fades into your desktop.
 

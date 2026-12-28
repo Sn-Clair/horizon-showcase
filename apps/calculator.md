@@ -2,11 +2,13 @@
 <img src="../assets/art/app-calculator.svg" alt="Calculator: The answer, before you press equals" width="100%">
 </p>
 
-[Horizon OS](../README.md) &nbsp;·&nbsp; [All apps](../README.md#apps) &nbsp;·&nbsp; Version 1.0.3, December 2026
+[Horizon OS](../README.md) &nbsp;·&nbsp; [All apps](../README.md#apps) &nbsp;·&nbsp; Version 1.2.0, December 2026
 
 Type a calculation the way you would write it, and the answer appears as you go. Horizon leaves out Microsoft's Calculator, so this one had to earn its place.
 
 <a href="../assets/screens/calculator.png"><img src="../assets/screens/calculator.webp" alt="The Calculator window" width="100%"></a>
+
+Four small moons hang behind the history, one for each kind of calculation.
 
 <br>
 
