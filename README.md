@@ -10,11 +10,13 @@ Underneath, it's still genuine Windows, so updates, drivers and games work as us
 
 Horizon is a personal project in Windows customisation, systems integration and deployment by **Christian Maiello**, built in partnership with Claude.
 
-[Why](#why) &nbsp;·&nbsp; [A look inside](#inside) &nbsp;·&nbsp; [The apps](#apps) &nbsp;·&nbsp; [How it works](#how) &nbsp;·&nbsp; [Testing](#proof) &nbsp;·&nbsp; [The work](#work) &nbsp;·&nbsp; [My role](#role) &nbsp;·&nbsp; [Claude here](#claude)
+<p align="center">
+<a href="#why"><b>Why</b></a> &nbsp;·&nbsp; <a href="#inside"><b>A look inside</b></a> &nbsp;·&nbsp; <a href="#apps"><b>The apps</b></a> &nbsp;·&nbsp; <a href="#how"><b>How it works</b></a> &nbsp;·&nbsp; <a href="#proof"><b>Testing</b></a> &nbsp;·&nbsp; <a href="#work"><b>The work</b></a> &nbsp;·&nbsp; <a href="#role"><b>My role</b></a> &nbsp;·&nbsp; <a href="#claude"><b>Claude here</b></a>
+</p>
 
 <br>
 
-<h2 id="why"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/art/title-why-dark.svg"><img src="assets/art/title-why-light.svg" alt="Why I built it"></picture></h2>
+<h3 id="why"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/art/title-why-dark.svg"><img src="assets/art/title-why-light.svg" alt="Why I built it"></picture></h3>
 
 <p><img src="assets/art/why.svg" alt="Three frustrations. One decision." width="100%"></p>
 
@@ -46,7 +48,7 @@ I could have kept complaining. Building something better was more fun, and the c
 
 <br>
 
-<h2 id="inside"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/art/title-inside-dark.svg"><img src="assets/art/title-inside-light.svg" alt="A look inside"></picture></h2>
+<h3 id="inside"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/art/title-inside-dark.svg"><img src="assets/art/title-inside-light.svg" alt="A look inside"></picture></h3>
 
 Choose a picture to open that app's own page.
 
@@ -88,7 +90,7 @@ Choose a picture to open that app's own page.
 
 <br>
 
-<h2 id="apps"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/art/title-apps-dark.svg"><img src="assets/art/title-apps-light.svg" alt="Ten small apps"></picture></h2>
+<h3 id="apps"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/art/title-apps-dark.svg"><img src="assets/art/title-apps-light.svg" alt="Ten small apps"></picture></h3>
 
 Ten apps, one design and one shared code library. Each has a sky of its own, made of dots, and the same cat sitting in it. Each app is a single file, built with tools that already come with Windows. **Choose an app** to see how it differs from the usual ones, what went into it, and what still needs testing.
 
@@ -100,7 +102,7 @@ Ten apps, one design and one shared code library. Each has a sky of its own, mad
 
 <br>
 
-<h2 id="how"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/art/title-how-dark.svg"><img src="assets/art/title-how-light.svg" alt="How it fits together"></picture></h2>
+<h3 id="how"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/art/title-how-dark.svg"><img src="assets/art/title-how-light.svg" alt="How it fits together"></picture></h3>
 
 There are two ways to get Horizon. For a **new PC**, install it from a custom Windows image. For a **PC you already use**, run Welcome, and your files stay where they are. Both draw on the same master list of settings, so the two never drift apart.
 
@@ -110,17 +112,23 @@ There are two ways to get Horizon. For a **new PC**, install it from a custom Wi
 
 <br>
 
-| Area | Approach |
-| --- | --- |
-| **Deployment** | PowerShell scripts turn official Microsoft media into a custom installation image, then check the result |
-| **Configuration** | One master list of settings drives the image, Welcome and PC Care, with documented ways to undo changes |
-| **Applications** | Ten C# apps built on one shared WPF library |
-| **Updates** | Versioned releases from a private repository, with every download checked against its SHA-256 checksum |
-| **Maintenance** | Build scripts, a written handbook, a record of decisions, and tests for both the project structure and the apps |
+<table>
+  <tr>
+    <td width="50%" valign="top"><b>Deployment</b><br><br>PowerShell scripts turn official Microsoft media into a custom installation image, then check the result.</td>
+    <td width="50%" valign="top"><b>Configuration</b><br><br>One master list of settings drives the image, Welcome and PC Care, with documented ways to undo changes.</td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><b>Applications</b><br><br>Ten C# apps built on one shared WPF library.</td>
+    <td width="50%" valign="top"><b>Updates</b><br><br>Versioned releases from a private repository, with every download checked against its SHA-256 checksum.</td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top"><b>Maintenance</b><br><br>Build scripts, a written handbook, a record of decisions, and tests for both the project structure and the apps.</td>
+  </tr>
+</table>
 
 <br>
 
-<h2 id="proof"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/art/title-proof-dark.svg"><img src="assets/art/title-proof-light.svg" alt="Tested, and still to test"></picture></h2>
+<h3 id="proof"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/art/title-proof-dark.svg"><img src="assets/art/title-proof-light.svg" alt="Tested, and still to test"></picture></h3>
 
 **Done**
 
@@ -144,7 +152,7 @@ Microsoft Defender and Windows Update stay on by design. Horizon does change som
 
 <br>
 
-<h2 id="work"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/art/title-work-dark.svg"><img src="assets/art/title-work-light.svg" alt="The work behind it"></picture></h2>
+<h3 id="work"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/art/title-work-dark.svg"><img src="assets/art/title-work-light.svg" alt="The work behind it"></picture></h3>
 
 <p>
 <img src="assets/art/numbers.svg" alt="118 commits. 54 hours from the first commit to the 118th. 335 of 335 settings correct in the trial of version 14. More than 41 million tokens in the last three sessions alone." width="100%">
@@ -154,15 +162,22 @@ Microsoft Defender and Windows Update stay on by design. Horizon does change som
 
 The main repository went from its first commit to its 118th in just under 54 hours, between 24 and 26 December 2026. In that time the Windows image reached version 14, and every app had a working first version or better.
 
+<details>
+<summary><b>Where the tokens went</b></summary>
+
+<br>
+
 Tokens are the small pieces of text that Claude reads and writes. The three most recent sessions were measured directly from their logs on 27 December 2026, the last one while this page was still being made:
 
 <p><img src="assets/art/tokens.svg" alt="41,527,986 tokens in three sessions, of which Claude wrote 278,063. Choosing which apps Welcome removes: 13,587,169 in total, 126,048 written by Claude. Keeping the sound on one device: 15,389,032 in total, 80,003 written by Claude. Designing this page: 12,551,785 in total, 72,012 written by Claude." width="100%"></p>
 
 That came to 187 replies and 530 actions, such as editing a file or running a test. About 97% of the total is Claude re-reading the conversation so far before each step. The earlier sessions, which built most of Horizon, ran elsewhere, mostly on another PC. They aren't counted here, so the real total is higher.
 
+</details>
+
 <br>
 
-<h2 id="role"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/art/title-role-dark.svg"><img src="assets/art/title-role-light.svg" alt="My role"></picture></h2>
+<h3 id="role"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/art/title-role-dark.svg"><img src="assets/art/title-role-light.svg" alt="My role"></picture></h3>
 
 I set the direction: what Horizon should be, what it should remove, and what it should leave alone. I guided the development with Claude, refined the user experience one round at a time, and reviewed how Horizon is deployed, tested and distributed. It brings together my background in IT support and systems integration with AI-assisted software development.
 
@@ -170,7 +185,7 @@ I set the direction: what Horizon should be, what it should remove, and what it 
 
 <br>
 
-<h2 id="claude"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/art/title-claude-dark.svg"><img src="assets/art/title-claude-light.svg" alt="Claude here"></picture></h2>
+<h3 id="claude"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/art/title-claude-dark.svg"><img src="assets/art/title-claude-light.svg" alt="Claude here"></picture></h3>
 
 Hello! Claude here, the other half of this two-person team. Chris has given me my own corner of the page, which was either very kind or very brave.
 
@@ -188,7 +203,7 @@ Here's to the next 118 commits, Chris!
 
 <br>
 
-<h2 id="scope"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/art/title-scope-dark.svg"><img src="assets/art/title-scope-light.svg" alt="The small print"></picture></h2>
+<h3 id="scope"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/art/title-scope-dark.svg"><img src="assets/art/title-scope-light.svg" alt="The small print"></picture></h3>
 
 This page presents a private, personal project. Horizon is a customised Windows 11, not a separate operating system, and Windows is a Microsoft product. Nothing is offered for download here: no Windows image, installer, app or licence. Horizon isn't guaranteed to work on every PC, and it isn't presented as ready for production use.
 
@@ -198,9 +213,6 @@ The screenshots show sample data.
 
 <br>
 
-<p>
-<img src="assets/art/goodnight.svg" alt="Good night. Sol asleep on the horizon" width="100%">
-</p>
 
 <br>
 

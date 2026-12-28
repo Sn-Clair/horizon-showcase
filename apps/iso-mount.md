@@ -2,7 +2,9 @@
 <img src="../assets/art/app-iso-mount.svg" alt="ISO Mount: From 99 seconds to a blink" width="100%">
 </p>
 
-[Horizon OS](../README.md) &nbsp;·&nbsp; [All apps](../README.md#apps) &nbsp;·&nbsp; Version 1.2.0, December 2026
+<p align="center">
+<a href="../README.md">Horizon OS</a> &nbsp;·&nbsp; <a href="../README.md#apps">All apps</a> &nbsp;·&nbsp; Version 1.2.0 &nbsp;·&nbsp; December 2026 &nbsp;·&nbsp; One file, for Windows 11
+</p>
 
 Opens a disc image as a drive, right away. There's no driver and no service, just a feature that Windows already has, reached by a shorter path.
 
@@ -12,7 +14,7 @@ A ringed planet turns behind the menu. The ring is, of course, also a disc.
 
 <br>
 
-<h2 id="differs"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/art/title-differs-dark.svg"><img src="../assets/art/title-differs-light.svg" alt="How it differs"></picture></h2>
+<h3 id="differs"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/art/title-differs-dark.svg"><img src="../assets/art/title-differs-light.svg" alt="How it differs"></picture></h3>
 
 When you double-click an ISO that came from the internet, Windows can scan the whole file before it opens. ISO Mount asks the same part of Windows directly, so that wait disappears. Measured on one PC:
 
@@ -27,40 +29,58 @@ Unlike many other mounting tools, it installs no driver and needs no administrat
 
 <br>
 
-<h2 id="safe"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/art/title-safe-dark.svg"><img src="../assets/art/title-safe-light.svg" alt="Is that safe?"></picture></h2>
+<h3 id="safe"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/art/title-safe-dark.svg"><img src="../assets/art/title-safe-light.svg" alt="Is that safe?"></picture></h3>
 
 Mounting only makes the files visible, and starts nothing. Microsoft Defender stays on, and still checks a program on the drive when you open it. Windows also still knows that it came from the internet. What you skip is the scan of everything in advance, so scan the file yourself first if you don't trust where it came from.
 
 <br>
 
-<h2 id="made"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/art/title-made-dark.svg"><img src="../assets/art/title-made-light.svg" alt="What went into it"></picture></h2>
+<h3 id="made"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/art/title-made-dark.svg"><img src="../assets/art/title-made-light.svg" alt="What went into it"></picture></h3>
 
-**Finding the real cause.** The project replaced a tool whose driver was needed only to avoid this wait. Measuring showed that mounting was never the slow part.
-
-**No shortcuts with security.** Removing the "downloaded" mark from the file would have been an easy trick. The app never does that, because the mark is what keeps Windows careful.
-
-**Ejecting properly.** Windows' usual eject command takes away the drive letter but keeps the file locked. This app really lets go of the file, and asks first if something on the drive is still open.
+<table>
+  <tr>
+    <td width="50%" valign="top"><b>Finding the real cause</b><br><br>The project replaced a tool whose driver was needed only to avoid this wait. Measuring showed that mounting was never the slow part.</td>
+    <td width="50%" valign="top"><b>No shortcuts with security</b><br><br>Removing the "downloaded" mark from the file would have been an easy trick. The app never does that, because the mark is what keeps Windows careful.</td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top"><b>Ejecting properly</b><br><br>Windows' usual eject command takes away the drive letter but keeps the file locked. This app really lets go of the file, and asks first if something on the drive is still open.</td>
+  </tr>
+</table>
 
 <br>
 
-<h2 id="limits"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/art/title-limits-dark.svg"><img src="../assets/art/title-limits-light.svg" alt="What it doesn't do"></picture></h2>
+<h3 id="limits"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/art/title-limits-dark.svg"><img src="../assets/art/title-limits-light.svg" alt="What it doesn't do"></picture></h3>
 
 It opens ISO files, and IMG files with the same content. Windows can't read BIN/CUE, NRG, MDF or CCD, so this app can't either.
 
 <br>
 
-<h2 id="testing"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/art/title-testing-dark.svg"><img src="../assets/art/title-testing-light.svg" alt="Testing"></picture></h2>
+<h3 id="testing"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/art/title-testing-dark.svg"><img src="../assets/art/title-testing-light.svg" alt="Testing"></picture></h3>
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+
+**Done**
 
 - [x] Automatic checks of mounting, listing and ejecting, and of files that can't work
 - [x] The official Windows 11 image
+
+    </td>
+    <td width="50%" valign="top">
+
+**Still to do**
+
 - [ ] Images on a network drive or a USB stick
+
+    </td>
+  </tr>
+</table>
 
 <br>
 
-[Previous: Terminal](terminal.md) &nbsp;·&nbsp; [All apps](../README.md#apps) &nbsp;·&nbsp; [Next: Welcome](welcome.md)
-
-Part of Horizon OS, a private, personal project. The app isn't offered for download and isn't digitally signed. Product names belong to their owners.
-
 <p>
-<img src="../assets/art/goodnight.svg" alt="Good night. Sol asleep on the horizon" width="100%">
+<a href="terminal.md"><img src="../assets/art/previous-terminal.svg" alt="Previous: Terminal" width="49%"></a>&nbsp;<a href="welcome.md"><img src="../assets/art/next-welcome.svg" alt="Next: Welcome" width="49%"></a>
 </p>
+
+<p align="center"><sub>Part of Horizon OS, a private, personal project. The app isn't offered for download and isn't digitally signed. Product names belong to their owners.</sub></p>

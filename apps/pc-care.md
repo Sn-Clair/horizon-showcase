@@ -2,7 +2,9 @@
 <img src="../assets/art/app-pc-care.svg" alt="PC Care: Maintenance without the mystery" width="100%">
 </p>
 
-[Horizon OS](../README.md) &nbsp;·&nbsp; [All apps](../README.md#apps) &nbsp;·&nbsp; Version 2.4.0, December 2026
+<p align="center">
+<a href="../README.md">Horizon OS</a> &nbsp;·&nbsp; <a href="../README.md#apps">All apps</a> &nbsp;·&nbsp; Version 2.4.0 &nbsp;·&nbsp; December 2026 &nbsp;·&nbsp; One file, for Windows 11
+</p>
 
 Startup programs, drivers, system health, privacy settings and unwanted apps, all in one place. It was first two separate apps, which were joined and extended.
 
@@ -12,7 +14,7 @@ A heartbeat runs through its green sky.
 
 <br>
 
-<h2 id="differs"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/art/title-differs-dark.svg"><img src="../assets/art/title-differs-light.svg" alt="How it differs"></picture></h2>
+<h3 id="differs"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/art/title-differs-dark.svg"><img src="../assets/art/title-differs-light.svg" alt="How it differs"></picture></h3>
 
 | A typical PC optimiser | Horizon PC Care |
 | --- | --- |
@@ -25,37 +27,54 @@ It also shows more startup entries than Task Manager does, and reads each drive'
 
 <br>
 
-<h2 id="made"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/art/title-made-dark.svg"><img src="../assets/art/title-made-light.svg" alt="What went into it"></picture></h2>
+<h3 id="made"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/art/title-made-dark.svg"><img src="../assets/art/title-made-light.svg" alt="What went into it"></picture></h3>
 
-**One list of settings.** The same file drives PC Care, Welcome and the Windows image. It follows the recommended profiles of two well-known tools, Chris Titus' WinUtil and O&O ShutUp10. PC Care checks both for news once a day when you open the page, but never switches anything on by itself.
-
-**Trust, then verify.** After every switch, the app reads the setting back from Windows. It never shows a change that didn't really happen.
-
-**Respect for other people's changes.** If something else has changed a setting in the meantime, undoing leaves it alone.
-
-**A sharper sense of "empty".** An empty list can mean "nothing there" or "couldn't look". The app treats those as two different answers, so it never reports success by mistake.
+<table>
+  <tr>
+    <td width="50%" valign="top"><b>One list of settings</b><br><br>The same file drives PC Care, Welcome and the Windows image. It follows the recommended profiles of two well-known tools, Chris Titus' WinUtil and O&O ShutUp10. PC Care checks both for news once a day when you open the page, but never switches anything on by itself.</td>
+    <td width="50%" valign="top"><b>Trust, then verify</b><br><br>After every switch, the app reads the setting back from Windows. It never shows a change that didn't really happen.</td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><b>Respect for other people's changes</b><br><br>If something else has changed a setting in the meantime, undoing leaves it alone.</td>
+    <td width="50%" valign="top"><b>A sharper sense of "empty"</b><br><br>An empty list can mean "nothing there" or "couldn't look". The app treats those as two different answers, so it never reports success by mistake.</td>
+  </tr>
+</table>
 
 <br>
 
-<h2 id="limits"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/art/title-limits-dark.svg"><img src="../assets/art/title-limits-light.svg" alt="What it doesn't do"></picture></h2>
+<h3 id="limits"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/art/title-limits-dark.svg"><img src="../assets/art/title-limits-light.svg" alt="What it doesn't do"></picture></h3>
 
 It never downloads or installs drivers. Microsoft apps that it removes don't come back by themselves, but most can be installed again from the Microsoft Store. Some manufacturers' sites refuse automatic checks, so for those it only offers a link.
 
 <br>
 
-<h2 id="testing"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/art/title-testing-dark.svg"><img src="../assets/art/title-testing-light.svg" alt="Testing"></picture></h2>
+<h3 id="testing"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/art/title-testing-dark.svg"><img src="../assets/art/title-testing-light.svg" alt="Testing"></picture></h3>
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+
+**Done**
 
 - [x] 54 checks with administrator rights in the virtual machine trial of Horizon v14
 - [x] Drive health compared with Windows' own figures on three real drives
+
+    </td>
+    <td width="50%" valign="top">
+
+**Still to do**
+
 - [ ] The full administrator test on a real PC
 - [ ] Failing drives, which have only been simulated
 
+    </td>
+  </tr>
+</table>
+
 <br>
 
-[Previous: Sunrise](sunrise.md) &nbsp;·&nbsp; [All apps](../README.md#apps) &nbsp;·&nbsp; [Next: Terminal](terminal.md)
-
-Part of Horizon OS, a private, personal project. The app isn't offered for download and isn't digitally signed. Product names belong to their owners.
-
 <p>
-<img src="../assets/art/goodnight.svg" alt="Good night. Sol asleep on the horizon" width="100%">
+<a href="sunrise.md"><img src="../assets/art/previous-sunrise.svg" alt="Previous: Sunrise" width="49%"></a>&nbsp;<a href="terminal.md"><img src="../assets/art/next-terminal.svg" alt="Next: Terminal" width="49%"></a>
 </p>
+
+<p align="center"><sub>Part of Horizon OS, a private, personal project. The app isn't offered for download and isn't digitally signed. Product names belong to their owners.</sub></p>
