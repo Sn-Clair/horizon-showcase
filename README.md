@@ -4,11 +4,9 @@
 
 <br>
 
-Horizon takes Windows 11 Pro and turns the volume down. The adverts, Copilot, Edge and the apps nobody asked for are gone. In their place are a calm, consistent design, ten purpose-built apps, and a resident cat named Sol.
+Horizon takes Windows 11 Pro and turns the volume down. It reduces promotional surfaces, removes selected bundled apps and introduces a calm design, ten purpose-built apps and Sol the cat.
 
-Underneath, it's still genuine Windows, so updates, drivers and games work as usual.
-
-Horizon is a personal project in Windows customisation, systems integration and deployment by **Christian Maiello**, built in partnership with Claude.
+**Christian Maiello** led the project's design, configuration and deployment, with AI-assisted development by Claude. It is a personal Windows customisation project, not a separate operating system or a production-ready distribution. Driver, game and update compatibility beyond the documented tests is still to be verified.
 
 <p align="center">
 <a href="#why"><b>Why</b></a> &nbsp;·&nbsp; <a href="#inside"><b>A look inside</b></a> &nbsp;·&nbsp; <a href="#apps"><b>The apps</b></a> &nbsp;·&nbsp; <a href="#how"><b>How it works</b></a> &nbsp;·&nbsp; <a href="#proof"><b>Testing</b></a> &nbsp;·&nbsp; <a href="#work"><b>The work</b></a> &nbsp;·&nbsp; <a href="#role"><b>My role</b></a> &nbsp;·&nbsp; <a href="#claude"><b>Claude here</b></a>
@@ -40,7 +38,7 @@ Everyone depends on PDFs, and Adobe prices them accordingly. I was tired of the 
 
 HP's printer apps were full of bugs. On my own PC, HP's app couldn't even install its own driver. It had one job.
 
-**So I made [Print and Scan](apps/print-and-scan.md):** built for any brand, it speaks the open standards that modern network printers already share. No driver, no manufacturer's software, no crying.
+**So I made [Print and Scan](apps/print-and-scan.md):** built around the open standards supported by compatible modern network printers and scanners. There is no separate manufacturer app or driver in this workflow; USB-only and legacy devices are outside its scope.
 
 <br>
 
@@ -50,15 +48,15 @@ I could have kept complaining. Building something better was more fun, and the c
 
 <h3 id="inside"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/art/title-inside-dark.svg"><img src="assets/art/title-inside-light.svg" alt="A look inside"></picture></h3>
 
-Choose a picture to open that app's own page.
+Choose a picture or its caption to open that app's own page, where full-size screenshots, tested behaviour and limits are available.
 
 <a href="apps/welcome.md"><img src="assets/screens/welcome-ufo.gif" alt="Welcome: Sol wakes up on his little planet, a UFO picks him up, and he flies to the first question" width="100%"></a>
 
-**[Welcome](apps/welcome.md)** is setup without the interrogation: ten short steps that ask only what matters. Sol sleeps on his own little planet until you wake him, and then commutes by UFO. Already running Windows 11? It can add Horizon to the PC you have, and remove it again if you change your mind.
+**[Welcome](apps/welcome.md)** is setup without the interrogation: ten short steps that ask only what matters. Sol sleeps on his own little planet until you wake him, and then commutes by UFO. Already running Windows 11? It is designed to add Horizon to the PC you have and reverse its supported changes. An earlier version was tested for removal; the current version still needs that check.
 
 <table>
   <tr>
-    <td width="50%" valign="top"><a href="apps/pc-care.md"><picture><source media="(prefers-color-scheme: light)" srcset="assets/screens/pc-care-light-small.webp"><img src="assets/screens/pc-care-small.webp" alt="PC Care with its privacy switches" width="100%"></picture></a><br><a href="apps/pc-care.md"><b>PC Care</b></a><br>Startup, drivers, system health and privacy in one place. Every switch can be undone.</td>
+    <td width="50%" valign="top"><a href="apps/pc-care.md"><picture><source media="(prefers-color-scheme: light)" srcset="assets/screens/pc-care-light-small.webp"><img src="assets/screens/pc-care-small.webp" alt="PC Care with its privacy switches" width="100%"></picture></a><br><a href="apps/pc-care.md"><b>PC Care</b></a><br>Startup, drivers, system health and privacy in one place. Records earlier settings for supported undo operations, leaving other changes alone.</td>
     <td width="50%" valign="top"><a href="apps/terminal.md"><picture><source media="(prefers-color-scheme: light)" srcset="assets/screens/terminal-light-small.webp"><img src="assets/screens/terminal-small.webp" alt="Terminal, with Sol lying on a planet with a ring" width="100%"></picture></a><br><a href="apps/terminal.md"><b>Terminal</b></a><br>PowerShell, dressed for Linux. Sol works the late shift, from a planet of his own.</td>
   </tr>
   <tr>
@@ -66,7 +64,7 @@ Choose a picture to open that app's own page.
     <td width="50%" valign="top"><a href="apps/horizon-apps.md"><picture><source media="(prefers-color-scheme: light)" srcset="assets/screens/horizon-apps-light-small.webp"><img src="assets/screens/horizon-apps-small.webp" alt="Horizon Apps listing the apps with their versions" width="100%"></picture></a><br><a href="apps/horizon-apps.md"><b>Horizon Apps</b></a><br>A small app store of its own, for installing, updating and removing the other apps.</td>
   </tr>
   <tr>
-    <td width="50%" valign="top"><a href="apps/print-and-scan.md"><picture><source media="(prefers-color-scheme: light)" srcset="assets/screens/print-and-scan-light-small.webp"><img src="assets/screens/print-and-scan-small.webp" alt="Print and Scan with its preview and margins" width="100%"></picture></a><br><a href="apps/print-and-scan.md"><b>Print and Scan</b></a><br>No driver, your own margins, and a preview that keeps its promises.</td>
+    <td width="50%" valign="top"><a href="apps/print-and-scan.md"><picture><source media="(prefers-color-scheme: light)" srcset="assets/screens/print-and-scan-light-small.webp"><img src="assets/screens/print-and-scan-small.webp" alt="Print and Scan with its preview and margins" width="100%"></picture></a><br><a href="apps/print-and-scan.md"><b>Print and Scan</b></a><br>Compatible network printers, editable margins and a print preview.</td>
     <td width="50%" valign="top"><a href="apps/calculator.md"><picture><source media="(prefers-color-scheme: light)" srcset="assets/screens/calculator-light-small.webp"><img src="assets/screens/calculator-small.webp" alt="Calculator with its scientific keys and history" width="100%"></picture></a><br><a href="apps/calculator.md"><b>Calculator</b></a><br>The answer appears while you're still typing.</td>
   </tr>
 </table>
@@ -95,7 +93,7 @@ Choose a picture to open that app's own page.
 Ten apps, one design and one shared code library. Every app is a window onto the same small planet, each at another place: orbits in Clock, dunes in PDF Reader, an eclipse in ISO Mount. Dark mode is dusk there, and light mode is the morning after. The pictures on this page follow your own setting. The same cat turns up everywhere. Each app is a single file, built with tools that already come with Windows. **Choose an app** to see how it differs from the usual ones, what went into it, and what still needs testing.
 
 <p>
-<a href="apps/calculator.md"><img src="assets/art/orbit-calculator.svg" alt="Calculator: Shows the answer as you type" width="25%" align="top"></a><a href="apps/clock.md"><img src="assets/art/orbit-clock.svg" alt="Clock: Alarms, timers and a stopwatch" width="25%" align="top"></a><a href="apps/pdf-reader.md"><img src="assets/art/orbit-pdf-reader.svg" alt="PDF Reader: Views and edits PDFs, no Adobe needed" width="25%" align="top"></a><a href="apps/print-and-scan.md"><img src="assets/art/orbit-print-and-scan.svg" alt="Print and Scan: Built for any brand, no driver needed" width="25%" align="top"></a><br>
+<a href="apps/calculator.md"><img src="assets/art/orbit-calculator.svg" alt="Calculator: Shows the answer as you type" width="25%" align="top"></a><a href="apps/clock.md"><img src="assets/art/orbit-clock.svg" alt="Clock: Alarms, timers and a stopwatch" width="25%" align="top"></a><a href="apps/pdf-reader.md"><img src="assets/art/orbit-pdf-reader.svg" alt="PDF Reader: Views and edits PDFs, no Adobe needed" width="25%" align="top"></a><a href="apps/print-and-scan.md"><img src="assets/art/orbit-print-and-scan.svg" alt="Print and Scan: For compatible modern network printers" width="25%" align="top"></a><br>
 <a href="apps/sunrise.md"><img src="assets/art/orbit-sunrise.svg" alt="Sunrise: Greets you with a sunrise at sign-in" width="33%" align="top"></a><img src="assets/art/orbit-sol.svg" alt="Sol, the cat in the middle. Not an app. Head of morale" width="34%" align="top"><a href="apps/pc-care.md"><img src="assets/art/orbit-pc-care.svg" alt="PC Care: Settings, drivers and system health" width="33%" align="top"></a><br>
 <a href="apps/terminal.md"><img src="assets/art/orbit-terminal.svg" alt="Terminal: PowerShell with a Linux look" width="25%" align="top"></a><a href="apps/iso-mount.md"><img src="assets/art/orbit-iso-mount.svg" alt="ISO Mount: Opens disc images as drives" width="25%" align="top"></a><a href="apps/welcome.md"><img src="assets/art/orbit-welcome.svg" alt="Welcome: Guides you through setup" width="25%" align="top"></a><a href="apps/horizon-apps.md"><img src="assets/art/orbit-horizon-apps.svg" alt="Horizon Apps: Installs and updates the others" width="25%" align="top"></a>
 </p>
@@ -104,7 +102,7 @@ Ten apps, one design and one shared code library. Every app is a window onto the
 
 <h3 id="how"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/art/title-how-dark.svg"><img src="assets/art/title-how-light.svg" alt="How it fits together"></picture></h3>
 
-There are two ways to get Horizon. For a **new PC**, install it from a custom Windows image. For a **PC you already use**, run Welcome, and your files stay where they are. Both draw on the same master list of settings, so the two never drift apart.
+Horizon is designed for two deployment paths: a custom Windows image for a new PC, and Welcome for configuring an existing Windows 11 installation without moving personal files. Both draw on a shared settings list to reduce drift. They are tested separately, and current-version removal is still an open test.
 
 <p>
 <img src="assets/art/map.svg" alt="Two ways in. One list of settings. Shared settings feed Welcome and PC Care, which set up the PC you already use. The official Windows 11 image, the shared settings and the ten apps go into a custom image, which is tested in a virtual machine and then installed on a new PC. Horizon Apps keeps the apps up to date on both." width="100%">
@@ -135,7 +133,7 @@ There are two ways to get Horizon. For a **new PC**, install it from a custom Wi
 - [x] Horizon v14 was installed in a virtual machine on 25 December 2026, and all 335 settings were correct
 - [x] Welcome added Horizon to a real laptop and removed it again, using an earlier release
 - [x] Print and Scan printed on both sides and right to the edge on a real HP printer
-- [x] The new versions of all ten apps were tested next to the old ones on Windows machines in the cloud, and nothing got worse
+- [x] The ten updated apps were compared with older versions on Windows machines in the cloud; those checks reported no regressions
 - [x] Downloads are checked for integrity, sign-in tokens are protected by Windows, and every release has a version number
 
 **Next**
