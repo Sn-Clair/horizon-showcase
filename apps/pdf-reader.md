@@ -3,12 +3,12 @@
 </p>
 
 <p align="center">
-<a href="../README.md">Horizon OS</a> &nbsp;·&nbsp; <a href="../README.md#apps">All apps</a> &nbsp;·&nbsp; Version 1.4.0 &nbsp;·&nbsp; December 2026 &nbsp;·&nbsp; One file, for Windows 11
+<a href="../README.md">Horizon OS</a> &nbsp;·&nbsp; <a href="../README.md#apps">All apps</a> &nbsp;·&nbsp; Version 1.5.0 &nbsp;·&nbsp; December 2026 &nbsp;·&nbsp; One file, for Windows 11
 </p>
 
 Opens PDFs as tabs in one window, and edits them too. It was made out of frustration with Adobe's pricing, and with viewers that open a separate window for every file.
 
-<a href="../assets/screens/pdf-reader.png"><img src="../assets/screens/pdf-reader.webp" alt="The PDF Reader window" width="100%"></a>
+<a href="../assets/screens/pdf-reader.png"><picture><source media="(prefers-color-scheme: light)" srcset="../assets/screens/pdf-reader-light.webp"><img src="../assets/screens/pdf-reader.webp" alt="The PDF Reader window" width="100%"></picture></a>
 
 <br>
 

@@ -58,16 +58,16 @@ Choose a picture to open that app's own page.
 
 <table>
   <tr>
-    <td width="50%" valign="top"><a href="apps/pc-care.md"><img src="assets/screens/pc-care-small.webp" alt="PC Care with its privacy switches" width="100%"></a><br><a href="apps/pc-care.md"><b>PC Care</b></a><br>Startup, drivers, system health and privacy in one place. Every switch can be undone.</td>
-    <td width="50%" valign="top"><a href="apps/terminal.md"><img src="assets/screens/terminal-small.webp" alt="Terminal with the Horizon sun made of dots, and Sol typing on a laptop" width="100%"></a><br><a href="apps/terminal.md"><b>Terminal</b></a><br>PowerShell, dressed for Linux. Sol works the late shift in the corner.</td>
+    <td width="50%" valign="top"><a href="apps/pc-care.md"><picture><source media="(prefers-color-scheme: light)" srcset="assets/screens/pc-care-light-small.webp"><img src="assets/screens/pc-care-small.webp" alt="PC Care with its privacy switches" width="100%"></picture></a><br><a href="apps/pc-care.md"><b>PC Care</b></a><br>Startup, drivers, system health and privacy in one place. Every switch can be undone.</td>
+    <td width="50%" valign="top"><a href="apps/terminal.md"><picture><source media="(prefers-color-scheme: light)" srcset="assets/screens/terminal-light-small.webp"><img src="assets/screens/terminal-small.webp" alt="Terminal, with Sol lying on a planet with a ring" width="100%"></picture></a><br><a href="apps/terminal.md"><b>Terminal</b></a><br>PowerShell, dressed for Linux. Sol works the late shift, from a planet of his own.</td>
   </tr>
   <tr>
-    <td width="50%" valign="top"><a href="apps/clock.md"><img src="assets/screens/clock-small.webp" alt="Clock with timers drawn as setting suns" width="100%"></a><br><a href="apps/clock.md"><b>Clock</b></a><br>Each timer is a small sun. When it sets, time's up.</td>
-    <td width="50%" valign="top"><a href="apps/horizon-apps.md"><img src="assets/screens/horizon-apps-small.webp" alt="Horizon Apps listing the apps with their versions" width="100%"></a><br><a href="apps/horizon-apps.md"><b>Horizon Apps</b></a><br>A small app store of its own, for installing, updating and removing the other apps.</td>
+    <td width="50%" valign="top"><a href="apps/clock.md"><picture><source media="(prefers-color-scheme: light)" srcset="assets/screens/clock-light-small.webp"><img src="assets/screens/clock-small.webp" alt="Clock with timers drawn as planets around the sun" width="100%"></picture></a><br><a href="apps/clock.md"><b>Clock</b></a><br>Each timer is a planet on its way around the sun. When it's all the way round, time's up.</td>
+    <td width="50%" valign="top"><a href="apps/horizon-apps.md"><picture><source media="(prefers-color-scheme: light)" srcset="assets/screens/horizon-apps-light-small.webp"><img src="assets/screens/horizon-apps-small.webp" alt="Horizon Apps listing the apps with their versions" width="100%"></picture></a><br><a href="apps/horizon-apps.md"><b>Horizon Apps</b></a><br>A small app store of its own, for installing, updating and removing the other apps.</td>
   </tr>
   <tr>
-    <td width="50%" valign="top"><a href="apps/print-and-scan.md"><img src="assets/screens/print-and-scan-small.webp" alt="Print and Scan with its preview and margins" width="100%"></a><br><a href="apps/print-and-scan.md"><b>Print and Scan</b></a><br>No driver, your own margins, and a preview that keeps its promises.</td>
-    <td width="50%" valign="top"><a href="apps/calculator.md"><img src="assets/screens/calculator-small.webp" alt="Calculator with its scientific keys and history" width="100%"></a><br><a href="apps/calculator.md"><b>Calculator</b></a><br>The answer appears while you're still typing.</td>
+    <td width="50%" valign="top"><a href="apps/print-and-scan.md"><picture><source media="(prefers-color-scheme: light)" srcset="assets/screens/print-and-scan-light-small.webp"><img src="assets/screens/print-and-scan-small.webp" alt="Print and Scan with its preview and margins" width="100%"></picture></a><br><a href="apps/print-and-scan.md"><b>Print and Scan</b></a><br>No driver, your own margins, and a preview that keeps its promises.</td>
+    <td width="50%" valign="top"><a href="apps/calculator.md"><picture><source media="(prefers-color-scheme: light)" srcset="assets/screens/calculator-light-small.webp"><img src="assets/screens/calculator-small.webp" alt="Calculator with its scientific keys and history" width="100%"></picture></a><br><a href="apps/calculator.md"><b>Calculator</b></a><br>The answer appears while you're still typing.</td>
   </tr>
 </table>
 
@@ -92,7 +92,7 @@ Choose a picture to open that app's own page.
 
 <h3 id="apps"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/art/title-apps-dark.svg"><img src="assets/art/title-apps-light.svg" alt="Ten small apps"></picture></h3>
 
-Ten apps, one design and one shared code library. They share one dusky sky, made of dots, and the same cat sitting in it. Each app is a single file, built with tools that already come with Windows. **Choose an app** to see how it differs from the usual ones, what went into it, and what still needs testing.
+Ten apps, one design and one shared code library. Every app is a window onto the same small planet, each at another place: orbits in Clock, dunes in PDF Reader, an eclipse in ISO Mount. Dark mode is dusk there, and light mode is the morning after. The pictures on this page follow your own setting. The same cat turns up everywhere. Each app is a single file, built with tools that already come with Windows. **Choose an app** to see how it differs from the usual ones, what went into it, and what still needs testing.
 
 <p>
 <a href="apps/calculator.md"><img src="assets/art/orbit-calculator.svg" alt="Calculator: Shows the answer as you type" width="25%" align="top"></a><a href="apps/clock.md"><img src="assets/art/orbit-clock.svg" alt="Clock: Alarms, timers and a stopwatch" width="25%" align="top"></a><a href="apps/pdf-reader.md"><img src="assets/art/orbit-pdf-reader.svg" alt="PDF Reader: Views and edits PDFs, no Adobe needed" width="25%" align="top"></a><a href="apps/print-and-scan.md"><img src="assets/art/orbit-print-and-scan.svg" alt="Print and Scan: Built for any brand, no driver needed" width="25%" align="top"></a><br>

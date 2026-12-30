@@ -3,12 +3,12 @@
 </p>
 
 <p align="center">
-<a href="../README.md">Horizon OS</a> &nbsp;·&nbsp; <a href="../README.md#apps">All apps</a> &nbsp;·&nbsp; Version 1.5.0 &nbsp;·&nbsp; December 2026 &nbsp;·&nbsp; One file, for Windows 11
+<a href="../README.md">Horizon OS</a> &nbsp;·&nbsp; <a href="../README.md#apps">All apps</a> &nbsp;·&nbsp; Version 1.7.0 &nbsp;·&nbsp; December 2026 &nbsp;·&nbsp; One file, for Windows 11
 </p>
 
 Installs, updates and removes the other Horizon apps. Open it, and it shows what's new. Close it, and it's gone.
 
-<a href="../assets/screens/horizon-apps.png"><img src="../assets/screens/horizon-apps.webp" alt="The Horizon Apps window" width="100%"></a>
+<a href="../assets/screens/horizon-apps.png"><picture><source media="(prefers-color-scheme: light)" srcset="../assets/screens/horizon-apps-light.webp"><img src="../assets/screens/horizon-apps.webp" alt="The Horizon Apps window" width="100%"></picture></a>
 
 <br>
 

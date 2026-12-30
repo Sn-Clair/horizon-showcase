@@ -3,14 +3,14 @@
 </p>
 
 <p align="center">
-<a href="../README.md">Horizon OS</a> &nbsp;·&nbsp; <a href="../README.md#apps">All apps</a> &nbsp;·&nbsp; Version 2.5.0 &nbsp;·&nbsp; December 2026 &nbsp;·&nbsp; One file, for Windows 11
+<a href="../README.md">Horizon OS</a> &nbsp;·&nbsp; <a href="../README.md#apps">All apps</a> &nbsp;·&nbsp; Version 2.6.0 &nbsp;·&nbsp; December 2026 &nbsp;·&nbsp; One file, for Windows 11
 </p>
 
 Startup programs, drivers, system health, privacy settings and unwanted apps, all in one place. It was first two separate apps, which were joined and extended.
 
-<a href="../assets/screens/pc-care.png"><img src="../assets/screens/pc-care.webp" alt="The PC Care window" width="100%"></a>
+<a href="../assets/screens/pc-care.png"><picture><source media="(prefers-color-scheme: light)" srcset="../assets/screens/pc-care-light.webp"><img src="../assets/screens/pc-care.webp" alt="The PC Care window" width="100%"></picture></a>
 
-A heartbeat runs through its sky.
+It looks out on northern lights over a quiet lake, because checking on drivers is stressful enough.
 
 <br>
 

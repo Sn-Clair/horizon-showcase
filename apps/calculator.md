@@ -3,14 +3,14 @@
 </p>
 
 <p align="center">
-<a href="../README.md">Horizon OS</a> &nbsp;·&nbsp; <a href="../README.md#apps">All apps</a> &nbsp;·&nbsp; Version 1.3.0 &nbsp;·&nbsp; December 2026 &nbsp;·&nbsp; One file, for Windows 11
+<a href="../README.md">Horizon OS</a> &nbsp;·&nbsp; <a href="../README.md#apps">All apps</a> &nbsp;·&nbsp; Version 1.4.0 &nbsp;·&nbsp; December 2026 &nbsp;·&nbsp; One file, for Windows 11
 </p>
 
 Type a calculation the way you would write it, and the answer appears as you go. Horizon leaves out Microsoft's Calculator, so this one had to earn its place.
 
-<a href="../assets/screens/calculator.png"><img src="../assets/screens/calculator.webp" alt="The Calculator window" width="100%"></a>
+<a href="../assets/screens/calculator.png"><picture><source media="(prefers-color-scheme: light)" srcset="../assets/screens/calculator-light.webp"><img src="../assets/screens/calculator.webp" alt="The Calculator window" width="100%"></picture></a>
 
-Four small moons hang behind the history, one for each kind of calculation.
+Behind the keys, a field of dots rises like a curve. Sol sits on the highest point, naturally.
 
 <br>
 

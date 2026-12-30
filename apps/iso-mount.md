@@ -3,14 +3,14 @@
 </p>
 
 <p align="center">
-<a href="../README.md">Horizon OS</a> &nbsp;·&nbsp; <a href="../README.md#apps">All apps</a> &nbsp;·&nbsp; Version 1.3.0 &nbsp;·&nbsp; December 2026 &nbsp;·&nbsp; One file, for Windows 11
+<a href="../README.md">Horizon OS</a> &nbsp;·&nbsp; <a href="../README.md#apps">All apps</a> &nbsp;·&nbsp; Version 1.5.0 &nbsp;·&nbsp; December 2026 &nbsp;·&nbsp; One file, for Windows 11
 </p>
 
 Opens a disc image as a drive, right away. There's no driver and no service, just a feature that Windows already has, reached by a shorter path.
 
-<a href="../assets/screens/iso-mount.png"><img src="../assets/screens/iso-mount.webp" alt="The ISO Mount window" width="100%"></a>
+<a href="../assets/screens/iso-mount.png"><picture><source media="(prefers-color-scheme: light)" srcset="../assets/screens/iso-mount-light.webp"><img src="../assets/screens/iso-mount.webp" alt="The ISO Mount window" width="100%"></picture></a>
 
-A ringed planet turns behind the menu. The ring is, of course, also a disc.
+You drop the file on an eclipse. The dark disc in front of the sun is, of course, also a disc.
 
 <br>
 
@@ -43,6 +43,9 @@ Mounting only makes the files visible, and starts nothing. Microsoft Defender st
     <td width="50%" valign="top"><b>No shortcuts with security</b><br><br>Removing the "downloaded" mark from the file would have been an easy trick. The app never does that, because the mark is what keeps Windows careful.</td>
   </tr>
   <tr>
+    <td colspan="2" valign="top"><b>Falling into our own trap</b><br><br>The first right-click entry had the very wait the app was made to avoid. Whenever Windows itself starts a program with a downloaded ISO, it checks the file first. Five other ways to add an entry ended in the same check. Now Explorer hands the file over directly, and a downloaded ISO of 900 MB opened within about five seconds in the test.</td>
+  </tr>
+  <tr>
     <td colspan="2" valign="top"><b>Ejecting properly</b><br><br>Windows' usual eject command takes away the drive letter but keeps the file locked. This app really lets go of the file, and asks first if something on the drive is still open.</td>
   </tr>
 </table>
@@ -65,6 +68,7 @@ It opens ISO files, and IMG files with the same content. Windows can't read BIN/
 
 - [x] Automatic checks of mounting, listing and ejecting, and of files that can't work
 - [x] The official Windows 11 image
+- [x] The right-click entry with a downloaded ISO, clicked in a real Explorer on a machine in the cloud
 
     </td>
     <td width="50%" valign="top">

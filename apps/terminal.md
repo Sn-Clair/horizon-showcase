@@ -3,12 +3,12 @@
 </p>
 
 <p align="center">
-<a href="../README.md">Horizon OS</a> &nbsp;·&nbsp; <a href="../README.md#apps">All apps</a> &nbsp;·&nbsp; Version 1.7.0 &nbsp;·&nbsp; December 2026 &nbsp;·&nbsp; One file, for Windows 11
+<a href="../README.md">Horizon OS</a> &nbsp;·&nbsp; <a href="../README.md#apps">All apps</a> &nbsp;·&nbsp; Version 1.8.0 &nbsp;·&nbsp; December 2026 &nbsp;·&nbsp; One file, for Windows 11
 </p>
 
-A clean terminal window with the look of a Linux desktop, for the PowerShell that Windows already has. It opens with a short animation, and Sol types along in the corner.
+A clean terminal window with the look of a Linux desktop, for the PowerShell that Windows already has. It opens with a short animation, and Sol lies on a planet with a ring, typing along.
 
-<a href="../assets/screens/terminal.png"><img src="../assets/screens/terminal.webp" alt="The Terminal window" width="100%"></a>
+<a href="../assets/screens/terminal.png"><picture><source media="(prefers-color-scheme: light)" srcset="../assets/screens/terminal-light.webp"><img src="../assets/screens/terminal.webp" alt="The Terminal window" width="100%"></picture></a>
 
 <br>
 

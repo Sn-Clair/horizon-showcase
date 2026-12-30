@@ -3,12 +3,12 @@
 </p>
 
 <p align="center">
-<a href="../README.md">Horizon OS</a> &nbsp;·&nbsp; <a href="../README.md#apps">All apps</a> &nbsp;·&nbsp; Version 1.3.0 &nbsp;·&nbsp; December 2026 &nbsp;·&nbsp; One file, for Windows 11
+<a href="../README.md">Horizon OS</a> &nbsp;·&nbsp; <a href="../README.md#apps">All apps</a> &nbsp;·&nbsp; Version 1.4.0 &nbsp;·&nbsp; December 2026 &nbsp;·&nbsp; One file, for Windows 11
 </p>
 
 You sign in, and Sol is asleep on the horizon. The sun rises, Sol wakes up, stretches and looks around, and the picture fades into your desktop.
 
-<a href="../assets/screens/sunrise.png"><img src="../assets/screens/sunrise.webp" alt="The Sunrise window" width="100%"></a>
+<a href="../assets/screens/sunrise.png"><picture><source media="(prefers-color-scheme: light)" srcset="../assets/screens/sunrise-light.webp"><img src="../assets/screens/sunrise.webp" alt="The Sunrise window" width="100%"></picture></a>
 
 <br>
 

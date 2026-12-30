@@ -3,14 +3,14 @@
 </p>
 
 <p align="center">
-<a href="../README.md">Horizon OS</a> &nbsp;·&nbsp; <a href="../README.md#apps">All apps</a> &nbsp;·&nbsp; Version 1.3.0 &nbsp;·&nbsp; December 2026 &nbsp;·&nbsp; One file, for Windows 11
+<a href="../README.md">Horizon OS</a> &nbsp;·&nbsp; <a href="../README.md#apps">All apps</a> &nbsp;·&nbsp; Version 1.4.0 &nbsp;·&nbsp; December 2026 &nbsp;·&nbsp; One file, for Windows 11
 </p>
 
-A clock, alarms, timers and a stopwatch in one window. Each timer is a small sun that sets as the time runs out.
+A clock, alarms, timers and a stopwatch in one window. Each timer is a small planet on its way around the sun.
 
-<a href="../assets/screens/clock.png"><img src="../assets/screens/clock.webp" alt="The Clock window" width="100%"></a>
+<a href="../assets/screens/clock.png"><picture><source media="(prefers-color-scheme: light)" srcset="../assets/screens/clock-light.webp"><img src="../assets/screens/clock.webp" alt="The Clock window" width="100%"></picture></a>
 
-The sun in its sky stands where it really is at this hour. At night, there is the moon.
+The light on a planet's path is the time that is left. On the clock page, the planets are the hands.
 
 <br>
 
