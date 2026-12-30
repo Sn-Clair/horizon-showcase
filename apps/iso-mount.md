@@ -12,9 +12,8 @@ Opens a disc image as a drive, right away. There's no driver and no service, jus
 
 You drop the file on an eclipse. The dark disc in front of the sun is, of course, also a disc.
 
-<br>
 
-<h3 id="differs"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/art/title-differs-dark.svg"><img src="../assets/art/title-differs-light.svg" alt="How it differs"></picture></h3>
+<h2 id="differs">How it differs</h2>
 
 When you double-click an ISO that came from the internet, Windows can scan the whole file before it opens. ISO Mount asks the same part of Windows directly, so that wait disappears. Measured on one PC:
 
@@ -27,42 +26,37 @@ When you double-click an ISO that came from the internet, Windows can scan the w
 
 Unlike many other mounting tools, it installs no driver and needs no administrator rights.
 
-<br>
 
-<h3 id="safe"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/art/title-safe-dark.svg"><img src="../assets/art/title-safe-light.svg" alt="Is that safe?"></picture></h3>
+<h2 id="safe">Is that safe?</h2>
 
 Mounting only makes the files visible, and starts nothing. Microsoft Defender stays on, and still checks a program on the drive when you open it. Windows also still knows that it came from the internet. What you skip is the scan of everything in advance, so scan the file yourself first if you don't trust where it came from.
 
-<br>
 
-<h3 id="made"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/art/title-made-dark.svg"><img src="../assets/art/title-made-light.svg" alt="What went into it"></picture></h3>
+<h2 id="made">What went into it</h2>
 
-<table>
-  <tr>
-    <td width="50%" valign="top"><b>Finding the real cause</b><br><br>The project replaced a tool whose driver was needed only to avoid this wait. Measuring showed that mounting was never the slow part.</td>
-    <td width="50%" valign="top"><b>No shortcuts with security</b><br><br>Removing the "downloaded" mark from the file would have been an easy trick. The app never does that, because the mark is what keeps Windows careful.</td>
-  </tr>
-  <tr>
-    <td colspan="2" valign="top"><b>Falling into our own trap</b><br><br>The first right-click entry had the very wait the app was made to avoid. Whenever Windows itself starts a program with a downloaded ISO, it checks the file first. Five other ways to add an entry ended in the same check. Now Explorer hands the file over directly, and a downloaded ISO of 900 MB opened within about five seconds in the test.</td>
-  </tr>
-  <tr>
-    <td colspan="2" valign="top"><b>Ejecting properly</b><br><br>Windows' usual eject command takes away the drive letter but keeps the file locked. This app really lets go of the file, and asks first if something on the drive is still open.</td>
-  </tr>
-</table>
+**Finding the real cause**
 
-<br>
+The project replaced a tool whose driver was needed only to avoid this wait. Measuring showed that mounting was never the slow part.
 
-<h3 id="limits"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/art/title-limits-dark.svg"><img src="../assets/art/title-limits-light.svg" alt="What it doesn't do"></picture></h3>
+**No shortcuts with security**
+
+Removing the "downloaded" mark from the file would have been an easy trick. The app never does that, because the mark is what keeps Windows careful.
+
+**Falling into our own trap**
+
+The first right-click entry had the very wait the app was made to avoid. Whenever Windows itself starts a program with a downloaded ISO, it checks the file first. Five other ways to add an entry ended in the same check. Now Explorer hands the file over directly, and a downloaded ISO of 900 MB opened within about five seconds in the test.
+
+**Ejecting properly**
+
+Windows' usual eject command takes away the drive letter but keeps the file locked. This app really lets go of the file, and asks first if something on the drive is still open.
+
+
+<h2 id="limits">What it doesn't do</h2>
 
 It opens ISO files, and IMG files with the same content. Windows can't read BIN/CUE, NRG, MDF or CCD, so this app can't either.
 
-<br>
 
-<h3 id="testing"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/art/title-testing-dark.svg"><img src="../assets/art/title-testing-light.svg" alt="Testing"></picture></h3>
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
+<h2 id="testing">Testing</h2>
 
 **Done**
 
@@ -70,18 +64,10 @@ It opens ISO files, and IMG files with the same content. Windows can't read BIN/
 - [x] The official Windows 11 image
 - [x] The right-click entry with a downloaded ISO, clicked in a real Explorer on a machine in the cloud
 
-    </td>
-    <td width="50%" valign="top">
-
 **Still to do**
 
 - [ ] Images on a network drive or a USB stick
 
-    </td>
-  </tr>
-</table>
-
-<br>
 
 <p>
 <a href="terminal.md"><img src="../assets/art/previous-terminal.svg" alt="Previous: Terminal" width="49%"></a>&nbsp;<a href="welcome.md"><img src="../assets/art/next-welcome.svg" alt="Next: Welcome" width="49%"></a>
